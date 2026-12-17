@@ -728,6 +728,71 @@
         </div>
       </article>
 
+      <!-- TARJETA 8: BULO - SIN HISTORIAS (9 OSCARS) -->
+      <article class="bg-wa-panel border border-amber-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+        <!-- Imagen / Cabecera Perfil -->
+        <div class="relative h-72 sm:h-80 bg-slate-900">
+          <img src="./20261217.jpg" alt="Sin Historias - 9 nominaciones al Óscar" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/600x800/1c1917/fbbf24?text=Sin+Historias+9+Oscars';">
+
+          <!-- Etiqueta de estado -->
+          <div class="absolute top-3 left-3 bg-amber-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+            <i class="fa-solid fa-trophy"></i> <span>Bulo de Cine</span>
+          </div>
+
+          <!-- SELLO FAKE / BULO PEQUEÑO EN LA ESQUINA SUPERIOR DERECHA -->
+          <div class="absolute top-3 right-3 stamp-fake-small text-white text-[11px] font-black uppercase px-2.5 py-0.5 rounded border-2 text-center select-none animate-bounce">
+            ⚠️ BULO!
+          </div>
+
+          <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-amber-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+              <span class="text-amber-400 font-semibold">Corrección: ¡Fueron 9!</span>
+            </div>
+            <span class="text-[10px] text-slate-400">Premios Óscar</span>
+          </div>
+        </div>
+
+        <!-- Contenido -->
+        <div class="p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+                Sin Historias
+                <i class="fa-solid fa-clapperboard text-amber-400 text-base"></i>
+              </h3>
+              <p class="text-xs text-amber-400 font-medium">De 5 nada: ¡9 nominaciones al Óscar!</p>
+            </div>
+            <span class="bg-amber-950/40 text-amber-300 text-[11px] px-2.5 py-1 rounded-full border border-amber-900/30 font-medium">9 Óscars</span>
+          </div>
+
+          <!-- Etiquetas -->
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <span class="px-2.5 py-1 rounded-lg bg-red-950/30 text-red-400 border border-red-900/40"><i class="fa-solid fa-triangle-exclamation text-red-400 mr-1"></i> BULO</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-award text-amber-400 mr-1"></i> Mejor Silencio</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-film text-sky-400 mr-1"></i> 9 Nominaciones</span>
+          </div>
+
+          <!-- Texto -->
+          <div class="space-y-1.5 text-xs">
+            <span class="text-amber-400 font-semibold uppercase tracking-wider text-[10px]">Desmentido Cinematográfico</span>
+            <div class="space-y-2 bg-amber-950/15 p-3 rounded-xl border border-amber-900/30">
+              <p class="text-slate-200 leading-relaxed">
+                ¡Que no os engañen! La peli <strong>Sin Historias</strong> no fue nominada a <span class="line-through text-red-400">5 Óscars</span>, <strong>fueron 9</strong> —incluyendo <em>Mejor Drama Matutino</em>, <em>Mejor Silencio Administrativo</em> y <em>Mejor Ausencia de Mensajes</em>. La alfombra roja ya está preparada en Pontevedra. 🏆🍿
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+            <button onclick="abrirBromaSinHistorias()" class="flex-1 py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+              <i class="fa-solid fa-bullhorn"></i> Desmentir en WhatsApp
+            </button>
+            <button onclick="mostrarToast('La Academia: ¡Lo sentimos, se nos perdieron 4 nominaciones por el doble check azul! 🏆🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+              <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+            </button>
+          </div>
+        </div>
+      </article>
 
       
     </div>
@@ -832,6 +897,11 @@
 
         function abrirBromaGtaMeis() {
       const msg = encodeURIComponent("🎮🚨 ¡FAKE! El icónico juego sale en su versión en gallego: Grand Theft Auto MEIS 😂🔥");
+      window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
+    }
+
+        function abrirBromaSinHistorias() {
+      const msg = encodeURIComponent("🏆🚨 ¡BULO DESMENTIDO! La peli 'Sin Historias' no fue nominada a 5 Óscars, ¡FUERON 9! Incluyendo Mejor Silencio Administrativo y Mejor Drama Matutino 🎬🍿");
       window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
     }
 
