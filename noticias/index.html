@@ -1,9 +1,10 @@
+Aquí tienes el código HTML actualizado con la broma de la foto de IA en el perfil de Roberto (Admin): le he añadido el sello FAKE en la esquina superior derecha, he cambiado su etiqueta de estado y he incluido la nota sobre que la foto es IA y en la realidad está más gordo, además del botón para desmentirlo en WhatsApp (igual que el de Carlos).
 <!DOCTYPE html>
 <html lang="es" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Morriña Cero | Miembros & Coñas del Grupo - Roberto, Carlos (FAKE) & Capibara</title>
+  <title>Morriña Cero | Miembros & Coñas del Grupo - Roberto (FAKE), Carlos (FAKE) & Capibara</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -56,7 +57,7 @@
   <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-40 bg-wa-panel/90 backdrop-blur-md border-b border-wa-border/80 px-4 py-3">
     <div class="max-w-6xl mx-auto flex items-center justify-between">
-      <div class="flex items-center space-x-3">
+      <a href="https://morrinacero.es/" class="flex items-center space-x-3 hover:opacity-85 transition">
         <div class="w-10 h-10 rounded-full bg-black border-2 border-slate-700 flex items-center justify-center overflow-hidden shadow-inner select-none">
           <div class="text-center font-black leading-none tracking-tighter text-[9px] text-white">
             <span class="block border-b border-white pb-[1px]">MO<span class="text-[6px] text-emerald-400">CERO</span></span>
@@ -69,7 +70,7 @@
           </h1>
           <p class="text-[11px] text-emerald-400 font-medium">Pontevedra & Vigo</p>
         </div>
-      </div>
+      </a>
       <div class="flex items-center gap-2">
         <a href="https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 text-xs bg-wa-green hover:bg-[#1eb954] text-black font-bold px-3 py-1.5 rounded-full shadow transition">
           <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -78,6 +79,7 @@
       </div>
     </div>
   </header>
+
 
   <main class="max-w-6xl mx-auto px-4 py-6 w-full space-y-8 flex-grow">
     <!-- Alerta de Humor / Cabecera -->
@@ -90,28 +92,34 @@
         ¿Carlos, <span class="text-red-400">Consultor</span>? ¿Y la <span class="text-amber-400">Capibara</span>? 😂☕
       </h2>
       <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto mt-2 leading-relaxed">
-        Se confirma que Carlos solo viene por el bogavante y que la Capibara ha suspendido oficialmente sus elocuentes mensajes matutinos. ¡Lo que hay que ver!
+        Se confirma que la foto de Roberto es IA (está mucho más gordo), que Carlos solo viene por el bogavante y que la Capibara ha suspendido oficialmente sus elocuentes mensajes matutinos. ¡Lo que hay que ver!
       </p>
     </section>
 
-    <!-- Tres Columnas: Roberto (REAL) vs Carlos (FAKE) vs La Capibara -->
+    <!-- Tres Columnas: Roberto (FAKE IA) vs Carlos (FAKE) vs La Capibara -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
 
-      <!-- TARJETA 1: ROBERTO (REAL - ORGANIZADOR) -->
-      <article class="bg-wa-panel border border-wa-border rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between">
+      <!-- TARJETA 1: ROBERTO (FAKE - FOTO IA) -->
+      <article class="bg-wa-panel border border-red-900/40 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
         <!-- Imagen / Cabecera Perfil -->
         <div class="relative h-72 sm:h-80 bg-slate-900">
           <img src="./1000161763.webp" alt="Roberto Acha" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/600x800/1e293b/ffffff?text=Roberto+Acha';">
-          <!-- Sello Real / Verificado -->
-          <div class="absolute top-3 left-3 bg-emerald-500/90 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
-            <i class="fa-solid fa-circle-check"></i> <span>100% Real · Admin</span>
+          
+          <!-- SELLO FAKE PEQUEÑO EN LA ESQUINA SUPERIOR DERECHA -->
+          <div class="absolute top-3 right-3 stamp-fake-small text-white text-[11px] font-black uppercase px-2.5 py-0.5 rounded border-2 text-center select-none animate-bounce">
+            ⚠️ FAKE!
           </div>
-          <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-white/10 rounded-xl p-2.5 flex items-center justify-between text-xs">
+
+          <!-- Etiqueta de aviso -->
+          <div class="absolute top-3 left-3 bg-red-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+            <i class="fa-solid fa-triangle-exclamation"></i> <span>Foto IA · Admin</span>
+          </div>
+          <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-red-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
             <div class="flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-wa-green animate-pulse"></span>
-              <span class="text-white font-semibold">Organizador del Grupo</span>
+              <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+              <span class="text-red-400 font-semibold">FAKE · Generado por IA</span>
             </div>
-            <span class="text-[10px] text-emerald-400 font-mono">Pontevedra · Galicia</span>
+            <span class="text-[10px] text-slate-400 font-mono">Pontevedra · Galicia</span>
           </div>
         </div>
 
@@ -121,9 +129,9 @@
             <div>
               <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
                 Roberto <span class="text-sm font-semibold text-slate-400">(Admin)</span>
-                <i class="fa-solid fa-circle-check text-wa-green text-base"></i>
+                <i class="fa-solid fa-circle-xmark text-red-500 text-base"></i>
               </h3>
-              <p class="text-xs text-emerald-400 font-medium">Full Stack Software Engineer &amp; Organizador</p>
+              <p class="text-xs text-red-400 font-medium">Full Stack Software Engineer &amp; Usuario de IA</p>
             </div>
             <span class="bg-wa-card text-slate-300 text-[11px] px-2.5 py-1 rounded-full border border-wa-border font-medium">Pontevedra</span>
           </div>
@@ -133,23 +141,28 @@
             <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-code text-wa-green mr-1"></i> Software Engineer</span>
             <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-route text-amber-400 mr-1"></i> Rutas &amp; Andainas</span>
             <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-beer-mug-empty text-yellow-400 mr-1"></i> Cenas &amp; Casa Chano</span>
-            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-linux text-sky-400 mr-1"></i> Linux &amp; DevOps</span>
+            <span class="px-2.5 py-1 rounded-lg bg-red-950/30 text-red-400 border border-red-900/40"><i class="fa-solid fa-robot text-red-400 mr-1"></i> Foto IA (Más gordo)</span>
           </div>
 
           <!-- Sobre mí -->
           <div class="space-y-1.5 text-xs">
-            <span class="text-slate-400 font-semibold uppercase tracking-wider text-[10px]">Sobre mí</span>
-            <p class="text-slate-200 leading-relaxed bg-wa-card/40 p-3 rounded-xl border border-wa-border/50">
-              El que monta el tinglado de la web, organiza las rutas de senderismo y apunta a la gente a las cenas en WhatsApp. De Pontevedra, aficionado a la tecnología, el buen rollo y las escapadas por Galicia. 🤫🍻
-            </p>
+            <span class="text-red-400 font-semibold uppercase tracking-wider text-[10px]">Sobre mí (vs la realidad)</span>
+            <div class="space-y-2 bg-red-950/10 p-3 rounded-xl border border-red-900/30">
+              <p class="text-slate-200 leading-relaxed">
+                El que monta el tinglado de la web, organiza las rutas de senderismo y apunta a la gente a las cenas en WhatsApp. De Pontevedra, aficionado a la tecnología, el buen rollo y las escapadas por Galicia. 🤫🍻
+              </p>
+              <p class="text-red-300 font-medium pt-1.5 border-t border-red-900/20 flex items-center gap-1.5 text-[11px]">
+                <i class="fa-solid fa-triangle-exclamation text-red-400"></i> FAKE: La foto del admin Roberto es IA, está mucho más gordo.
+              </p>
+            </div>
           </div>
 
           <div class="pt-2 border-t border-wa-border/60 flex gap-2">
             <a href="https://morrinacero.es/roberto" target="_blank" class="flex-1 py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-200 border border-wa-border text-center text-xs font-semibold transition flex items-center justify-center gap-1.5">
               <i class="fa-solid fa-briefcase text-wa-green"></i> Ver Portfolio
             </a>
-            <button onclick="mostrarToast('Roberto dice: ¡Que no os engañe Carlos con lo de la ópera! 🤣')" class="py-2 px-3 rounded-xl bg-emerald-950/50 hover:bg-emerald-900/40 text-wa-green text-xs font-semibold transition border border-emerald-800/40">
-              <i class="fa-regular fa-message"></i> Hablar
+            <button onclick="abrirBromaRoberto()" class="py-2 px-3 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold transition shadow flex items-center gap-1.5">
+              <i class="fa-solid fa-robot"></i> Desmentir
             </button>
           </div>
         </div>
@@ -327,6 +340,11 @@
       }, 3000);
     }
 
+    function abrirBromaRoberto() {
+      const msg = encodeURIComponent("🚨 ¡ATENCIÓN GRUPO! FAKE confirmado: la foto del admin Roberto es IA, en realidad está mucho más gordo 😂🤖");
+      window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
+    }
+
     function abrirBromaCarlos() {
       const msg = encodeURIComponent("🚨 ¡ATENCIÓN GRUPO! Confirmado el perfil FAKE de Carlos de caballero cosmopolita 🍷😂 ¡En realidad viene a Casa Chano por el bogavante! 🦞");
       window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
@@ -339,3 +357,4 @@
   </script>
 </body>
 </html>
+
