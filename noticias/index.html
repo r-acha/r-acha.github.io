@@ -662,7 +662,74 @@
           </div>
         </div>
       </article>
+      <!-- TARJETA 7: FAKE - GRAND THEFT AUTO MEIS -->
+      <article class="bg-wa-panel border border-red-900/40 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+        <!-- Imagen / Cabecera Perfil -->
+        <div class="relative h-72 sm:h-80 bg-slate-900">
+          <img src="./1797536137464.jpg" alt="Grand Theft Auto MEIS" class="w-full h-full object-cover object-center" onerror="this.onerror=null; this.src='https://placehold.co/600x800/4c1d95/f472b6?text=GTA+MEIS';">
 
+          <!-- SELLO FAKE PEQUEÑO EN LA ESQUINA SUPERIOR DERECHA -->
+          <div class="absolute top-3 right-3 stamp-fake-small text-white text-[11px] font-black uppercase px-2.5 py-0.5 rounded border-2 text-center select-none animate-bounce">
+            ⚠️ FAKE!
+          </div>
+
+          <!-- Etiqueta de aviso -->
+          <div class="absolute top-3 left-3 bg-fuchsia-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+            <i class="fa-solid fa-gamepad"></i> <span>Lanzamiento Gamer</span>
+          </div>
+
+          <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-fuchsia-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+              <span class="text-red-400 font-semibold">FAKE · Edición en gallego</span>
+            </div>
+            <span class="text-[10px] text-slate-400">Meis</span>
+          </div>
+        </div>
+
+        <!-- Contenido -->
+        <div class="p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+                GTA MEIS
+                <i class="fa-solid fa-circle-xmark text-red-500 text-base"></i>
+              </h3>
+              <p class="text-xs text-fuchsia-400 font-medium">Grand Theft Auto en gallego</p>
+            </div>
+            <span class="bg-fuchsia-950/40 text-fuchsia-300 text-[11px] px-2.5 py-1 rounded-full border border-fuchsia-900/30 font-medium">En Gallego</span>
+          </div>
+
+          <!-- Etiquetas -->
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <span class="px-2.5 py-1 rounded-lg bg-red-950/30 text-red-400 border border-red-900/40"><i class="fa-solid fa-triangle-exclamation text-red-400 mr-1"></i> FAKE</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-gamepad text-fuchsia-400 mr-1"></i> Rockstar</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-location-dot text-amber-400 mr-1"></i> Meis</span>
+          </div>
+
+          <!-- Texto -->
+          <div class="space-y-1.5 text-xs">
+            <span class="text-red-400 font-semibold uppercase tracking-wider text-[10px]">Desmentido Oficial</span>
+            <div class="space-y-2 bg-red-950/10 p-3 rounded-xl border border-red-900/30">
+              <p class="text-slate-200 leading-relaxed">
+                El icónico juego sale en su versión en gallego. ¡Prepárate para recorrer Meis en <strong>Grand Theft Auto MEIS</strong>! 🎮🔥
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+            <button onclick="abrirBromaGtaMeis()" class="flex-1 py-2 px-3 rounded-xl bg-red-600 hover:bg-red-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+              <i class="fa-solid fa-bullhorn"></i> Desmentir en WhatsApp
+            </button>
+            <button onclick="mostrarToast('Rockstar: ¡Carallo, que a versión en galego aínda non está lista! 🎮🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+              <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+            </button>
+          </div>
+        </div>
+      </article>
+
+
+      
     </div>
 
     <!-- Mini Nota sobre las coñas del grupo -->
@@ -762,6 +829,12 @@
       const msg = encodeURIComponent("🎤🚨 ¡FAKE! La maqueta de No Dessert no saldrá esta semana. Maldito Roberto espera tener acabada la maqueta en el primer semestre del año. 😂🔥");
       window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
     }
+
+        function abrirBromaGtaMeis() {
+      const msg = encodeURIComponent("🎮🚨 ¡FAKE! El icónico juego sale en su versión en gallego: Grand Theft Auto MEIS 😂🔥");
+      window.open(`https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?text=${msg}`, '_blank');
+    }
+
   </script>
 </body>
 </html>
