@@ -99,7 +99,34 @@
     <section class="relative bg-wa-panel border border-wa-border rounded-2xl shadow-xl overflow-hidden" id="noticiasCarousel">
       <div id="carouselTrack" class="flex transition-transform duration-500 ease-in-out">
 
-        <!-- NOTICIA 1: EXPULSIÓN D.F.R. / AIRBAG -->
+        <!-- NOTICIA 1: ZAR ABANDONA EL GRUPO Y MONTA UN HARÉN -->
+        <div class="w-full flex-shrink-0 p-5 sm:p-6 relative border-l-4 border-emerald-500">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pr-0 md:pr-12">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                  Última Hora
+                </span>
+                <span class="text-[11px] text-slate-400 font-medium">Crónica Social · Morriña Cero</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-white leading-snug">
+                Zar abandona el grupo y monta un harén; el príncipe de Marruecos ya ha pedido cita para hacer networking
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+                Ante la falta de movimiento en el chat, <strong>Zar</strong> ha decidido independizarse y fundar su propio harén. Fuentes cercanas aseguran que el <strong>príncipe de Marruecos</strong> se ha puesto en contacto por privado para pedirle el enlace de invitación y ver si le hace un hueco en la lista de espera. 👑🐪
+              </p>
+            </div>
+            <div class="flex-shrink-0 flex items-center gap-2">
+              <div class="bg-emerald-950/60 border border-emerald-700/50 text-emerald-300 px-3.5 py-2 rounded-xl text-center">
+                <span class="block text-xl font-black text-emerald-400 leading-none">👑</span>
+                <span class="block text-[10px] uppercase tracking-wider font-semibold mt-1">Ex-Miembro</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NOTICIA 2: EXPULSIÓN D.F.R. / AIRBAG -->
         <div class="w-full flex-shrink-0 p-5 sm:p-6 relative border-l-4 border-amber-500">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pr-0 md:pr-12">
             <div class="space-y-2">
@@ -126,7 +153,7 @@
           </div>
         </div>
 
-        <!-- NOTICIA 2: LÍO DE POLÍTICA Y EXPULSIONES -->
+        <!-- NOTICIA 3: LÍO DE POLÍTICA Y EXPULSIONES -->
         <div class="w-full flex-shrink-0 p-5 sm:p-6 relative border-l-4 border-red-600">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pr-0 md:pr-12">
             <div class="space-y-2">
@@ -165,8 +192,9 @@
 
       <!-- Puntos indicadores -->
       <div class="flex items-center justify-center gap-2 pb-3">
-        <button onclick="irASlide(0)" class="carousel-dot w-2.5 h-2.5 rounded-full bg-amber-400 transition-all"></button>
+        <button onclick="irASlide(0)" class="carousel-dot w-2.5 h-2.5 rounded-full bg-emerald-400 transition-all"></button>
         <button onclick="irASlide(1)" class="carousel-dot w-2.5 h-2.5 rounded-full bg-slate-600 transition-all"></button>
+        <button onclick="irASlide(2)" class="carousel-dot w-2.5 h-2.5 rounded-full bg-slate-600 transition-all"></button>
       </div>
     </section>
 
@@ -474,16 +502,17 @@
   <script>
     // Lógica del Carrusel de Noticias
     let slideActual = 0;
-    const totalSlides = 2;
+    const totalSlides = 3;
+    const dotColors = ['bg-emerald-400', 'bg-amber-400', 'bg-red-500'];
 
     function actualizarCarrusel() {
       const track = document.getElementById('carouselTrack');
       const dots = document.querySelectorAll('.carousel-dot');
       track.style.transform = `translateX(-${slideActual * 100}%)`;
       dots.forEach((dot, idx) => {
-        dot.classList.remove('bg-amber-400', 'bg-red-500', 'bg-slate-600');
+        dot.classList.remove('bg-emerald-400', 'bg-amber-400', 'bg-red-500', 'bg-slate-600');
         if (idx === slideActual) {
-          dot.classList.add(idx === 0 ? 'bg-amber-400' : 'bg-red-500');
+          dot.classList.add(dotColors[idx]);
         } else {
           dot.classList.add('bg-slate-600');
         }
@@ -500,7 +529,8 @@
       actualizarCarrusel();
     }
 
-    setInterval(() => moverCarrusel(1), 6000);
+    // Cambia de noticia cada 15 segundos (15000 ms) para dar tiempo a leerlas
+    setInterval(() => moverCarrusel(1), 15000);
 
     // Toast y Broma WhatsApp
     function mostrarToast(mensaje) {
