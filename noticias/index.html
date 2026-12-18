@@ -98,6 +98,34 @@
     <section class="relative bg-wa-panel border border-wa-border rounded-2xl shadow-xl overflow-hidden" id="noticiasCarousel">
       <div id="carouselTrack" class="flex transition-transform duration-500 ease-in-out">
 
+        <!-- NOTICIA: VUELVEN LOS MENSAJES MAÑANEROS DE LA CAPIBARA -->
+        <div class="w-full flex-shrink-0 p-5 sm:p-6 relative border-l-4 border-pink-500">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 px-8 md:px-12">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-pink-600 text-white text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                  Última Hora
+                </span>
+                <span class="text-[11px] text-slate-400 font-medium">Crisis Matutina · Morriña Cero</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-white leading-snug">
+                La Capibara vuelve a las 9:42 en bata para "patear culos de vag@s" y denuncia garrafón en su camerino
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+                Se acabó la paz en el grupo: <strong>Geni (La Capibara)</strong> ha regresado a su oficio matutino con un cariñoso <em>"Malos días gandules"</em>. Eso sí, amenaza con reclamación porque el <strong>Licorca</strong> que le dejaron en el camerino es garrafón puro. <strong>Arantxa</strong> no ha tardado en chivarse: <em>"Fue el CEO"</em>. 🦫☕🍾
+              </p>
+            </div>
+            <div class="flex-shrink-0 flex items-center gap-2">
+              <div class="bg-pink-950/60 border border-pink-700/50 text-pink-300 px-3.5 py-2 rounded-xl text-center">
+                <span class="block text-xl font-black text-pink-400 leading-none">9:42</span>
+                <span class="block text-[10px] uppercase tracking-wider font-semibold mt-1">Vuelve</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
         <!-- NOTICIA 1: ELÍAS VUELVE AL GRUPO CON SUS IMÁGENES MAÑANERAS -->
         <div class="w-full flex-shrink-0 p-5 sm:p-6 relative border-l-4 border-amber-500">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 px-8 md:px-12">
@@ -1200,14 +1228,16 @@
 
     // Colores sincronizados con el borde izquierdo de cada noticia (de la 1 a la 7)
     const dotColors = [
-      'bg-amber-400',   // 1. Elías
-      'bg-red-500',     // 2. IA / Roberto
-      'bg-pink-400',    // 3. Capibara SS
-      'bg-sky-400',     // 4. Caso D.F.R.
-      'bg-emerald-400', // 5. Zar harén
-      'bg-amber-400',   // 6. Expulsión D.F.R.
-      'bg-red-500'      // 7. Lío política
+      'bg-pink-400',    // 1. Vuelta de la Capibara (9:42)
+      'bg-amber-400',   // 2. Elías
+      'bg-red-500',     // 3. IA / Roberto
+      'bg-pink-400',    // 4. Capibara SS
+      'bg-sky-400',     // 5. Caso D.F.R.
+      'bg-emerald-400', // 6. Zar harén
+      'bg-amber-400',   // 7. Expulsión D.F.R.
+      'bg-red-500'      // 8. Lío política
     ];
+
 
     // Genera los puntos automáticamente según el número de noticias
     const dotsContainer = document.getElementById('carouselDots');
