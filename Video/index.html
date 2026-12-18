@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morriña Cero — Reproductor</title>
+  <style>
+    :root {
+      --bg: #0b0e11;
+      --surface: #14191f;
+      --border: #242c37;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #131b24 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    header {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .filename {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .player-wrapper {
+      background: #000;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    video {
+      width: 100%;
+      max-height: 75vh;
+      display: block;
+      outline: none;
+    }
+
+    .controls-bar {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    button:hover {
+      background: #1d2530;
+      border-color: var(--accent);
+    }
+
+    .hint {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Morriña Cero</div>
+      <div class="filename" title="vid-20260528-wa0022_gwOvPTNv.mp4">vid-20260528-wa0022_gwOvPTNv.mp4</div>
+    </header>
+
+    <div class="player-wrapper">
+      <video id="videoPlayer" controls preload="metadata" playsinline>
+        <source src="./vid-20260528-wa0022_gwOvPTNv.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de vídeo HTML5.
+      </video>
+    </div>
+
+    <div class="controls-bar">
+      <div class="btn-group">
+        <button type="button" id="btnBack">-10s</button>
+        <button type="button" id="btnPlay">Reproducir / Pausa</button>
+        <button type="button" id="btnForward">+10s</button>
+        <button type="button" id="btnSpeed">Velocidad: 1x</button>
+        <button type="button" id="btnFullscreen">Pantalla completa</button>
+      </div>
+      <span class="hint">Atajos: Espacio (pausa), ← / → (±10s), F (pantalla completa)</span>
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById('videoPlayer');
+    const btnBack = document.getElementById('btnBack');
+    const btnPlay = document.getElementById('btnPlay');
+    const btnForward = document.getElementById('btnForward');
+    const btnSpeed = document.getElementById('btnSpeed');
+    const btnFullscreen = document.getElementById('btnFullscreen');
+
+    const speeds = [1, 1.25, 1.5, 2, 0.75];
+    let speedIndex = 0;
+
+    btnBack.addEventListener('click', () => {
+      video.currentTime = Math.max(0, video.currentTime - 10);
+    });
+
+    btnForward.addEventListener('click', () => {
+      video.currentTime = Math.min(video.duration || Infinity, video.currentTime + 10);
+    });
+
+    btnPlay.addEventListener('click', () => {
+      if (video.paused) video.play();
+      else video.pause();
+    });
+
+    btnSpeed.addEventListener('click', () => {
+      speedIndex = (speedIndex + 1) % speeds.length;
+      video.playbackRate = speeds[speedIndex];
+      btnSpeed.textContent = `Velocidad: ${speeds[speedIndex]}x`;
+    });
+
+    btnFullscreen.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        video.requestFullscreen?.();
+      } else {
+        document.exitFullscreen?.();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        video.paused ? video.play() : video.pause();
+      } else if (e.code === 'ArrowLeft') {
+        video.currentTime = Math.max(0, video.currentTime - 10);
+      } else if (e.code === 'ArrowRight') {
+        video.currentTime = Math.min(video.duration || Infinity, video.currentTime + 10);
+      } else if (e.key.toLowerCase() === 'f') {
+        !document.fullscreenElement ? video.requestFullscreen?.() : document.exitFullscreen?.();
+      }
+    });
+  </script>
+</body>
+</html>
