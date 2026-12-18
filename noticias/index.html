@@ -892,6 +892,71 @@
   </div>
 </article>
 
+      <!-- TARJETA: NUEVA PELÍCULA DE NARCOTRÁFICO / CAMEO CEO Y ARANTXA -->
+<article class="bg-wa-panel border border-purple-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+  <!-- Imagen / Cabecera Perfil -->
+  <div class="relative h-72 sm:h-80 bg-slate-900">
+    <img src="./peli-narco-morrina.jpg" alt="Rodaje secreto película narcotráfico" class="w-full h-full object-cover object-center" onerror="this.onerror=null; this.src='https://placehold.co/600x800/3b0764/e9d5ff?text=Cameo+CEO';">
+
+    <!-- Etiqueta de estado -->
+    <div class="absolute top-3 left-3 bg-purple-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+      <i class="fa-solid fa-magnifying-glass"></i> <span>Bulo sin confirmar</span>
+    </div>
+
+    <!-- Sello pequeño en esquina superior derecha -->
+    <div class="absolute top-3 right-3 bg-black/80 text-purple-300 border border-purple-500/60 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow">
+      🎬 EN RODAJE
+    </div>
+
+    <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-purple-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-purple-500 animate-ping"></span>
+        <span class="text-purple-300 font-semibold">¿Cameo del CEO y chica Bond?</span>
+      </div>
+      <span class="text-[10px] text-slate-400">Expediente abierto</span>
+    </div>
+  </div>
+
+  <!-- Contenido Perfil -->
+  <div class="p-5 space-y-4">
+    <div class="flex items-center justify-between">
+      <div>
+        <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+          Narcos: El Cargamento
+          <i class="fa-solid fa-clapperboard text-purple-400 text-base"></i>
+        </h3>
+        <p class="text-xs text-purple-400 font-medium">La superproducción secreta del grupo</p>
+      </div>
+      <span class="bg-purple-950/40 text-purple-300 text-[11px] px-2.5 py-1 rounded-full border border-purple-900/30 font-medium">Cine local</span>
+    </div>
+
+    <!-- Etiquetas -->
+    <div class="flex flex-wrap gap-1.5 text-[11px]">
+      <span class="px-2.5 py-1 rounded-lg bg-purple-950/40 text-purple-300 border border-purple-700/50 font-semibold"><i class="fa-solid fa-crown text-amber-400 mr-1"></i> Cameo CEO</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-gem text-pink-400 mr-1"></i> Arantxa (Bond)</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-triangle-exclamation text-amber-400 mr-1"></i> Intermediarios fail</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-water text-blue-400 mr-1"></i> Alcantarilla</span>
+    </div>
+
+    <!-- Sobre mí -->
+    <div class="space-y-1.5 text-xs">
+      <span class="text-purple-400 font-semibold uppercase tracking-wider text-[10px]">Bulo aún sin confirmar</span>
+      <p class="text-slate-200 leading-relaxed bg-purple-950/15 p-3 rounded-xl border border-purple-900/30">
+        Bulo aún sin confirmar: según fuentes de <strong>Geni</strong>, parte del grupo estaría preparando una nueva película de narcotráfico con <strong>cameo del CEO</strong> y <strong>Arantxa</strong> como chica Bond. El argumento: unos intermediarios tan desastre que reciben un cargamento enorme por error, les toca pagarlo de su bolsillo y acaban tirándolo por una alcantarilla. 🎬🕶️🤣
+      </p>
+    </div>
+
+    <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+      <button onclick="abrirBromaPeliNarco()" class="flex-1 py-2 px-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+        <i class="fa-solid fa-bullhorn"></i> Comentar bulo
+      </button>
+      <button onclick="mostrarToast('CEO: ¡Si no hay catering gratis no hago el cameo! 🎬🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+        <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+      </button>
+    </div>
+  </div>
+</article>
+
       
     </div>
 
@@ -1008,6 +1073,16 @@ function abrirBromaCatan() {
     "🎲🏝️ *ÚLTIMA HORA: CATÁN EDICIÓN A ILLA DE AROUSA*\n\n" +
     "Bulo aún sin confirmar: se filtra el lanzamiento donde el trigo se cambia por mejillones en batea (2:1) y el ladrón es la cola del puente en agosto.\n\n" +
     "Si llegas a O Carreirón antes de que te eche la zona azul, ganas la partida. 🦪🤣";
+
+  const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  window.open(url, '_blank');
+}
+
+    function abrirBromaPeliNarco() {
+  const texto = 
+    "🎬🕵️‍♂️ *NUEVO BULO: SUPERPRODUCCIÓN EN MORRIÑA CERO*\n\n" +
+    "Dicen que están preparando una película de narcotráfico con cameo del CEO y Arantxa de chica Bond.\n\n" +
+    "El argumento: unos intermediarios desastrosos reciben un cargamento gigante por error, les toca pagarlo y acaban tirándolo por una alcantarilla. 😂🕶️";
 
   const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
   window.open(url, '_blank');
