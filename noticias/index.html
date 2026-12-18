@@ -1117,6 +1117,71 @@
   </div>
 </article>
 
+      <!-- TARJETA: ROBERTO SEPULTADO POR DVDS Y SALVADO POR LA CAPIBARA -->
+<article class="bg-wa-panel border border-purple-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+  <!-- Imagen / Cabecera Perfil -->
+  <div class="relative h-72 sm:h-80 bg-slate-900">
+    <img src="./IMG-20261204-WA0000.jpg" alt="La Capibara rescatando a Roberto de una avalancha de DVDs" class="w-full h-full object-cover object-center" onerror="this.onerror=null; this.src='https://placehold.co/600x800/3b0764/e9d5ff?text=Avalancha+de+DVDs';">
+
+    <!-- Etiqueta de estado -->
+    <div class="absolute top-3 left-3 bg-purple-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+      <i class="fa-solid fa-magnifying-glass"></i> <span>Rescate en curso</span>
+    </div>
+
+    <!-- Sello pequeño en esquina superior derecha -->
+    <div class="absolute top-3 right-3 bg-black/80 text-amber-300 border border-amber-500/60 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow">
+      📀 AVALANCHA
+    </div>
+
+    <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-purple-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+        <span class="text-amber-300 font-semibold">¿Consola por 400 DVDs?</span>
+      </div>
+      <span class="text-[10px] text-slate-400">Expediente abierto</span>
+    </div>
+  </div>
+
+  <!-- Contenido Perfil -->
+  <div class="p-5 space-y-4">
+    <div class="flex items-center justify-between">
+      <div>
+        <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+          El Rescate del Siglo
+          <i class="fa-solid fa-compact-disc text-purple-400 text-base"></i>
+        </h3>
+        <p class="text-xs text-purple-400 font-medium">La Capibara evita la tragedia</p>
+      </div>
+      <span class="bg-purple-950/40 text-purple-300 text-[11px] px-2.5 py-1 rounded-full border border-purple-900/30 font-medium">Videoclub</span>
+    </div>
+
+    <!-- Etiquetas -->
+    <div class="flex flex-wrap gap-1.5 text-[11px]">
+      <span class="px-2.5 py-1 rounded-lg bg-purple-950/40 text-purple-300 border border-purple-700/50 font-semibold"><i class="fa-solid fa-paw text-amber-400 mr-1"></i> Capibara al rescate</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-film text-pink-400 mr-1"></i> Pulp Fiction</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-gamepad text-wa-green mr-1"></i> Sin consola</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-triangle-exclamation text-amber-400 mr-1"></i> Peligro real</span>
+    </div>
+
+    <!-- Sobre mí -->
+    <div class="space-y-1.5 text-xs">
+      <span class="text-purple-400 font-semibold uppercase tracking-wider text-[10px]">Suceso en el dormitorio</span>
+      <p class="text-slate-200 leading-relaxed bg-purple-950/15 p-3 rounded-xl border border-purple-900/30">
+        Dramático suceso en el dormitorio de <strong>Roberto</strong>: tras cambiar su consola por una estantería entera de DVDs, la pila cedió y estuvo a punto de morir aplastado entre <em>Inception</em>, <em>Forrest Gump</em> y <em>Toy Story</em>. Solo la valiente intervención de <strong>La Capibara</strong> con su chaleco blanco evitó la tragedia, aunque ahora exige el alta en la Seguridad Social como socorrista de videoclub. 📀🦫🛏️
+      </p>
+    </div>
+
+    <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+      <button onclick="abrirBromaDVDs()" class="flex-1 py-2 px-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+        <i class="fa-solid fa-bullhorn"></i> Comentar bulo
+      </button>
+      <button onclick="mostrarToast('La Capibara: ¡Ni una palabra más sobre cambiar la consola! 🦫📀')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+        <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+      </button>
+    </div>
+  </div>
+</article>
+
       
     </div>
 
@@ -1257,6 +1322,15 @@ function abrirBromaCatan() {
   window.open(url, '_blank');
 }
 
+    function abrirBromaDVDs() {
+  const texto = 
+    "🚨📀 *ÚLTIMA HORA: ROBERTO SEPULTADO POR SUS PROPIOS DVDs*\n\n" +
+    "Cambió la consola por una estantería entera de pelis y la avalancha casi le cuesta la vida entre Inception, Forrest Gump y Pulp Fiction.\n\n" +
+    "Solo La Capibara con su chaleco blanco logró rescatarlo a tiempo. Ahora exige contrato fijo de socorrista de videoclub. 🦫😂";
+
+  const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  window.open(url, '_blank');
+}
 
     function abrirBromaIbanGTA() {
   const texto = 
