@@ -1054,6 +1054,63 @@
         </div>
       </article>
 
+            <!-- TARJETA 14: LOS CERDOS SE QUEJAN (ALERTA PORCINA) -->
+      <article class="bg-wa-panel border border-lime-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+        <div class="relative h-72 sm:h-80 bg-slate-900">
+          <img src="./IMG-20260601-WA0011.jpg" alt="Costillas, chorizo y patatas - Alerta Porcina" class="w-full h-full object-cover object-center" onerror="this.onerror=null; this.src='https://placehold.co/600x800/365314/d9f99d?text=Alerta+Porcina';">
+          <div class="absolute top-3 left-3 bg-lime-600 text-black font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+            <i class="fa-solid fa-triangle-exclamation"></i> <span>Alerta Ecológica</span>
+          </div>
+          <div class="absolute top-3 right-3 bg-black/80 text-lime-300 border border-lime-500/60 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow">
+            🐷 EN PELIGRO
+          </div>
+          <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-lime-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-lime-400 animate-ping"></span>
+              <span class="text-lime-300 font-semibold">¿Peligro de extinción en Galicia?</span>
+            </div>
+            <span class="text-[10px] text-slate-400">Churrasco</span>
+          </div>
+        </div>
+
+        <div class="p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+                Alerta Porcina
+                <i class="fa-solid fa-drumstick-bite text-lime-400 text-base"></i>
+              </h3>
+              <p class="text-xs text-lime-400 font-medium">Los cerdos piden el estatuto de especie protegida</p>
+            </div>
+            <span class="bg-lime-950/40 text-lime-300 text-[11px] px-2.5 py-1 rounded-full border border-lime-900/30 font-medium">Sindicato</span>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <span class="px-2.5 py-1 rounded-lg bg-lime-950/40 text-lime-300 border border-lime-700/50 font-semibold"><i class="fa-solid fa-fire text-amber-400 mr-1"></i> Brasa mortal</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-utensils text-lime-400 mr-1"></i> Costilla &amp; Criollo</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-octopus-deploy text-pink-400 mr-1"></i> Adiós pulpo</span>
+            <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-shield-cat text-sky-400 mr-1"></i> Seprona avisado</span>
+          </div>
+
+          <div class="space-y-1.5 text-xs">
+            <span class="text-lime-400 font-semibold uppercase tracking-wider text-[10px]">Comunicado del Gremio de Cerdos</span>
+            <p class="text-slate-200 leading-relaxed bg-lime-950/15 p-3 rounded-xl border border-lime-900/30">
+              Tras arrasar con todo el pulpo de la ría (aún se ve el plato vacío en la esquina como prueba del delito), el sindicato porcino ha puesto el grito en el cielo: <strong>Carlos, Geni y Roberto</strong> se han pasado a la costilla y al chorizo a la brasa. Las asociaciones animalistas temen que entre los tres extingan la especie antes del domingo y exigen que les pongan una multa... o al menos les quiten el pan para mojar. 🐷🔥🍟
+            </p>
+          </div>
+
+          <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+            <button onclick="abrirBromaCerdos()" class="flex-1 py-2 px-3 rounded-xl bg-lime-600 hover:bg-lime-500 text-black text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+              <i class="fa-solid fa-bullhorn"></i> Comentar bulo
+            </button>
+            <button onclick="mostrarToast('Sindicato Porcino: ¡Primero el pulpo y ahora nosotros! ¡Nos vemos en el juzgado! 🐷🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+              <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+            </button>
+          </div>
+        </div>
+      </article>
+
+
     </div>
 
     <!-- Mini Nota sobre las coñas del grupo -->
@@ -1243,6 +1300,16 @@
       const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
       window.open(url, '_blank');
     }
+
+        function abrirBromaCerdos() {
+      const texto = 
+        "🐷🚨 *ALERTA ECOLÓGICA EN MORRIÑA CERO: LOS CERDOS SE REBELAN*\n\n" +
+        "Después de arrasar con el pulpo de la ría, Carlos, Geni y Roberto han atacado las costillas y el chorizo a la brasa.\n\n" +
+        "El sindicato porcino teme por la extinción de la especie y ya ha avisado al Seprona. ¡Alguien que les quite el tenedor y el pan! 🔥🍟🤣";
+      const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank');
+    }
+
   </script>
 </body>
 </html>
