@@ -1025,6 +1025,71 @@
   </div>
 </article>
 
+<!-- TARJETA: ERICK URANO ABDUCE A GENI Y ROBERTO -->
+<article class="bg-wa-panel border border-purple-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+  <!-- Imagen / Cabecera Perfil -->
+  <div class="relative h-72 sm:h-80 bg-slate-900">
+    <img src="./20261106_223612.heic" alt="Erick Urano abduciendo a Geni y Roberto" class="w-full h-full object-cover object-center" onerror="this.onerror=null; this.src='https://placehold.co/600x800/064e3b/6ee7b7?text=Abduccion+OVNI';">
+
+    <!-- Etiqueta de estado -->
+    <div class="absolute top-3 left-3 bg-purple-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+      <i class="fa-solid fa-magnifying-glass"></i> <span>Bulo sin confirmar</span>
+    </div>
+
+    <!-- Sello pequeño en esquina superior derecha -->
+    <div class="absolute top-3 right-3 bg-black/80 text-emerald-300 border border-emerald-500/60 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow">
+      🛸 ABDUCCIÓN
+    </div>
+
+    <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-purple-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span class="text-emerald-300 font-semibold">¿Rumbo a Urano sin billete?</span>
+      </div>
+      <span class="text-[10px] text-slate-400">Expediente X</span>
+    </div>
+  </div>
+
+  <!-- Contenido Perfil -->
+  <div class="p-5 space-y-4">
+    <div class="flex items-center justify-between">
+      <div>
+        <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+          Abducción en Sala
+          <i class="fa-solid fa-user-astronaut text-emerald-400 text-base"></i>
+        </h3>
+        <p class="text-xs text-purple-400 font-medium">Erick Urano se lleva a Geni y Roberto</p>
+      </div>
+      <span class="bg-purple-950/40 text-purple-300 text-[11px] px-2.5 py-1 rounded-full border border-purple-900/30 font-medium">Espacio</span>
+    </div>
+
+    <!-- Etiquetas -->
+    <div class="flex flex-wrap gap-1.5 text-[11px]">
+      <span class="px-2.5 py-1 rounded-lg bg-emerald-950/40 text-emerald-300 border border-emerald-700/50 font-semibold"><i class="fa-solid fa-meteor text-emerald-400 mr-1"></i> OVNI</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-beer-mug-empty text-amber-400 mr-1"></i> Caña salvada</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-compact-disc text-purple-400 mr-1"></i> Disco firmado</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-triangle-exclamation text-amber-400 mr-1"></i> Sin confirmar</span>
+    </div>
+
+    <!-- Sobre mí -->
+    <div class="space-y-1.5 text-xs">
+      <span class="text-purple-400 font-semibold uppercase tracking-wider text-[10px]">Bulo aún sin confirmar</span>
+      <p class="text-slate-200 leading-relaxed bg-purple-950/15 p-3 rounded-xl border border-purple-900/30">
+        Bulo aún sin confirmar: testigos presenciales aseguran que <strong>Erick Urano</strong> abrió el techo de la sala con un platillo volante para abducir a <strong>Geni</strong> y <strong>Roberto</strong> rumbo a su planeta. Se desconoce si los devolvió por exceso de retranca gallega, pero lo más importante quedó intacto: Roberto no soltó el disco firmado y la caña aterrizó sin derramar una gota. 🛸🍺🤣
+      </p>
+    </div>
+
+    <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+      <button onclick="abrirBromaAbduccion()" class="flex-1 py-2 px-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+        <i class="fa-solid fa-bullhorn"></i> Comentar bulo
+      </button>
+      <button onclick="mostrarToast('Roberto: ¡Que me abduzcan si quieren, pero la cerveza y el disco no se sueltan! 🛸🍺')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+        <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+      </button>
+    </div>
+  </div>
+</article>
+
       
     </div>
 
@@ -1155,6 +1220,16 @@ function abrirBromaCatan() {
   const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
   window.open(url, '_blank');
 }
+    function abrirBromaAbduccion() {
+  const texto = 
+    "🛸👽 *EXPEDIENTE X EN MORRIÑA CERO: ABDUCCIÓN EN DIRECTO*\n\n" +
+    "Bulo aún sin confirmar: Erick Urano intentó llevarse a Geni y Roberto en un platillo volante tras el concierto.\n\n" +
+    "Por suerte todo quedó en un susto: Roberto no soltó el disco firmado y la caña sobrevivió sin derramar ni una gota. 🍺🤣";
+
+  const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  window.open(url, '_blank');
+}
+
 
     function abrirBromaIbanGTA() {
   const texto = 
