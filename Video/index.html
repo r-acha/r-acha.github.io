@@ -69,21 +69,21 @@
     }
 
     .player-wrapper {
-      background: #000;
       position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    video {
       width: 100%;
-      max-height: 75vh;
-      display: block;
-      outline: none;
+      aspect-ratio: 16 / 9;
+      background: #000;
     }
 
-    .controls-bar {
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
       padding: 12px 20px;
       border-top: 1px solid var(--border);
       display: flex;
@@ -91,34 +91,22 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
+      color: var(--muted);
     }
 
-    .btn-group {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    button {
-      background: transparent;
+    a.btn {
       color: var(--text);
+      text-decoration: none;
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 6px 12px;
-      cursor: pointer;
-      font-size: 0.82rem;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    button:hover {
+    a.btn:hover {
       background: #1d2530;
       border-color: var(--accent);
-    }
-
-    .hint {
-      color: var(--muted);
-      font-size: 0.8rem;
     }
   </style>
 </head>
@@ -126,79 +114,23 @@
   <div class="container">
     <header>
       <div class="brand">Morriña Cero</div>
-      <div class="filename" title="vid-20260528-wa0022_gwOvPTNv.mp4">vid-20260528-wa0022_gwOvPTNv.mp4</div>
+      <div class="filename">VID-20260528-WA0022.mp4</div>
     </header>
 
     <div class="player-wrapper">
-      <video id="videoPlayer" controls preload="metadata" playsinline>
-        <source src="https://www.mediafire.com/file/ria24tt982nrf3v/VID-20260528-WA0022.mp4/file?dkey=jyeklopq6v6&r=99" type="video/mp4">
-        Tu navegador no soporta la reproducción de vídeo HTML5.
-      </video>
+      <iframe
+        src="https://mega.nz/embed/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc"
+        allowfullscreen
+        allow="autoplay; fullscreen"
+      ></iframe>
     </div>
 
-    <div class="controls-bar">
-      <div class="btn-group">
-        <button type="button" id="btnBack">-10s</button>
-        <button type="button" id="btnPlay">Reproducir / Pausa</button>
-        <button type="button" id="btnForward">+10s</button>
-        <button type="button" id="btnSpeed">Velocidad: 1x</button>
-        <button type="button" id="btnFullscreen">Pantalla completa</button>
-      </div>
-      <span class="hint">Atajos: Espacio (pausa), ← / → (±10s), F (pantalla completa)</span>
-    </div>
+    <footer>
+      <span>Si no reproduce desde aquí, ábrelo directamente en MEGA:</span>
+      <a class="btn" href="https://mega.nz/file/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc" target="_blank" rel="noopener noreferrer">
+        Abrir en MEGA
+      </a>
+    </footer>
   </div>
-
-  <script>
-    const video = document.getElementById('videoPlayer');
-    const btnBack = document.getElementById('btnBack');
-    const btnPlay = document.getElementById('btnPlay');
-    const btnForward = document.getElementById('btnForward');
-    const btnSpeed = document.getElementById('btnSpeed');
-    const btnFullscreen = document.getElementById('btnFullscreen');
-
-    const speeds = [1, 1.25, 1.5, 2, 0.75];
-    let speedIndex = 0;
-
-    btnBack.addEventListener('click', () => {
-      video.currentTime = Math.max(0, video.currentTime - 10);
-    });
-
-    btnForward.addEventListener('click', () => {
-      video.currentTime = Math.min(video.duration || Infinity, video.currentTime + 10);
-    });
-
-    btnPlay.addEventListener('click', () => {
-      if (video.paused) video.play();
-      else video.pause();
-    });
-
-    btnSpeed.addEventListener('click', () => {
-      speedIndex = (speedIndex + 1) % speeds.length;
-      video.playbackRate = speeds[speedIndex];
-      btnSpeed.textContent = `Velocidad: ${speeds[speedIndex]}x`;
-    });
-
-    btnFullscreen.addEventListener('click', () => {
-      if (!document.fullscreenElement) {
-        video.requestFullscreen?.();
-      } else {
-        document.exitFullscreen?.();
-      }
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
-      if (e.code === 'Space') {
-        e.preventDefault();
-        video.paused ? video.play() : video.pause();
-      } else if (e.code === 'ArrowLeft') {
-        video.currentTime = Math.max(0, video.currentTime - 10);
-      } else if (e.code === 'ArrowRight') {
-        video.currentTime = Math.min(video.duration || Infinity, video.currentTime + 10);
-      } else if (e.key.toLowerCase() === 'f') {
-        !document.fullscreenElement ? video.requestFullscreen?.() : document.exitFullscreen?.();
-      }
-    });
-  </script>
 </body>
 </html>
