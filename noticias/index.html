@@ -892,6 +892,7 @@
   </div>
 </article>
 
+      
       <!-- TARJETA: NUEVA PELÍCULA DE NARCOTRÁFICO / CAMEO CEO Y ARANTXA -->
 <article class="bg-wa-panel border border-purple-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
   <!-- Imagen / Cabecera Perfil -->
@@ -951,6 +952,73 @@
         <i class="fa-solid fa-bullhorn"></i> Comentar bulo
       </button>
       <button onclick="mostrarToast('CEO: ¡Si no hay catering gratis no hago el cameo! 🎬🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+        <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+      </button>
+    </div>
+  </div>
+</article>
+
+      const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  window.open(url, '_blank');
+}<!-- TARJETA: IBAN RODAS - GTA VI EDICIÓN CANGAS DO MORRAZO -->
+<article class="bg-wa-panel border border-purple-800/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
+  <!-- Imagen / Cabecera Perfil -->
+  <div class="relative h-72 sm:h-80 bg-slate-900">
+    <img src="./Screenshot_20261217_210701_Gallery.jpg" alt="Iban Rodas GTA VI Cangas do Morrazo" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://placehold.co/600x800/3b0764/e9d5ff?text=Iban+Rodas+GTA+VI';">
+
+    <!-- Etiqueta de estado -->
+    <div class="absolute top-3 left-3 bg-purple-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full flex items-center gap-1 shadow-md">
+      <i class="fa-solid fa-magnifying-glass"></i> <span>Bulo sin confirmar</span>
+    </div>
+
+    <!-- Sello pequeño en esquina superior derecha -->
+    <div class="absolute top-3 right-3 bg-black/80 text-purple-300 border border-purple-500/60 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow">
+      🎮 FILTRADO
+    </div>
+
+    <div class="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-sm border border-purple-900/50 rounded-xl p-2.5 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-purple-500 animate-ping"></span>
+        <span class="text-purple-300 font-semibold">¿Protagonista de GTA VI?</span>
+      </div>
+      <span class="text-[10px] text-slate-400">Expediente abierto</span>
+    </div>
+  </div>
+
+  <!-- Contenido Perfil -->
+  <div class="p-5 space-y-4">
+    <div class="flex items-center justify-between">
+      <div>
+        <h3 class="text-xl font-extrabold text-white flex items-center gap-1.5">
+          Iban Rodas
+          <i class="fa-solid fa-gamepad text-purple-400 text-base"></i>
+        </h3>
+        <p class="text-xs text-purple-400 font-medium">El jefe final de Cangas do Morrazo</p>
+      </div>
+      <span class="bg-purple-950/40 text-purple-300 text-[11px] px-2.5 py-1 rounded-full border border-purple-900/30 font-medium">Cangas</span>
+    </div>
+
+    <!-- Etiquetas -->
+    <div class="flex flex-wrap gap-1.5 text-[11px]">
+      <span class="px-2.5 py-1 rounded-lg bg-purple-950/40 text-purple-300 border border-purple-700/50 font-semibold"><i class="fa-solid fa-star text-amber-400 mr-1"></i> GTA VI</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-ambulance text-red-400 mr-1"></i> Ambulancia VIP</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-sun text-pink-400 mr-1"></i> Camisa hawaiana</span>
+      <span class="px-2.5 py-1 rounded-lg bg-wa-card text-slate-300 border border-wa-border"><i class="fa-solid fa-triangle-exclamation text-amber-400 mr-1"></i> Sin confirmar</span>
+    </div>
+
+    <!-- Sobre mí -->
+    <div class="space-y-1.5 text-xs">
+      <span class="text-purple-400 font-semibold uppercase tracking-wider text-[10px]">Bulo aún sin confirmar</span>
+      <p class="text-slate-200 leading-relaxed bg-purple-950/15 p-3 rounded-xl border border-purple-900/30">
+        Bulo aún sin confirmar: se filtra la portada de <strong>GTA VI: Edición Cangas do Morrazo</strong> protagonizada por <strong>Iban Rodas</strong>. Según los rumores, Rockstar ha cambiado Miami por la ría y el coche deportivo por una ambulancia con sirenas turbo para saltarse las rotondas con 5 estrellas de búsqueda. 🌴🚓😎
+      </p>
+    </div>
+
+    <div class="pt-2 border-t border-wa-border/60 flex gap-2">
+      <button onclick="abrirBromaIbanGTA()" class="flex-1 py-2 px-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+        <i class="fa-solid fa-bullhorn"></i> Comentar bulo
+      </button>
+      <button onclick="mostrarToast('Iban Rodas: ¡En Cangas con esta camisa ya tengo las 5 estrellas puestas! 😎🌴')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
         <i class="fa-solid fa-face-laugh-beam"></i> Reírse
       </button>
     </div>
@@ -1088,7 +1156,15 @@ function abrirBromaCatan() {
   window.open(url, '_blank');
 }
 
-    
+    function abrirBromaIbanGTA() {
+  const texto = 
+    "🌴🎮 *NUEVO BULO: GTA VI EDICIÓN CANGAS DO MORRAZO*\n\n" +
+    "Se filtra la portada con Iban Rodas como protagonista oficial. Al parecer Rockstar ha cambiado Miami por la ría y las persecuciones se hacen en ambulancia con sirena turbo.\n\n" +
+    "Con esa camisa hawaiana y esas gafas ya entra a la partida con 5 estrellas de búsqueda. 😎🚑";
+
+  const url = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  window.open(url, '_blank');
+}
   </script>
 </body>
 </html>
