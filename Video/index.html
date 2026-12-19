@@ -1,136 +1,143 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Morriña Cero — Reproductor</title>
-  <style>
-    :root {
-      --bg: #0b0e11;
-      --surface: #14191f;
-      --border: #242c37;
-      --text: #e6edf3;
-      --muted: #8b949e;
-      --accent: #38bdf8;
+  <title>Morriña Cero | Reproductor — Sin Historias (Trailer)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            wa: {
+              green: '#22c55e',
+              emerald: '#128C7E',
+              teal: '#075E54',
+              dark: '#0b141a',
+              panel: '#111b21',
+              card: '#1f2c34',
+              hover: '#2a3942',
+              border: '#2a3942'
+            }
+          }
+        }
+      }
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #131b24 0%, var(--bg) 60%);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 960px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-    }
-
-    header {
-      padding: 14px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      font-size: 0.95rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .filename {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .player-wrapper {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: #000;
-    }
-
-    iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    footer {
-      padding: 12px 20px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    a.btn {
-      color: var(--text);
-      text-decoration: none;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 12px;
-      transition: background 0.15s ease, border-color 0.15s ease;
-    }
-
-    a.btn:hover {
-      background: #1d2530;
-      border-color: var(--accent);
-    }
-  </style>
+  </script>
 </head>
-<body>
-  <div class="container">
-    <header>
-      <div class="brand">Morriña Cero</div>
-      <div class="filename">VID-20260528-WA0022.mp4</div>
-    </header>
+<body class="bg-wa-dark text-slate-100 font-sans min-h-screen flex flex-col">
 
-    <div class="player-wrapper">
-      <iframe
-        src="https://mega.nz/embed/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc"
-        allowfullscreen
-        allow="autoplay; fullscreen"
-      ></iframe>
-    </div>
-
-    <footer>
-      <span>Si no reproduce desde aquí, ábrelo directamente en MEGA:</span>
-      <a class="btn" href="https://mega.nz/file/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc" target="_blank" rel="noopener noreferrer">
-        Abrir en MEGA
+  <!-- Top Navigation Bar (idéntica a noticias) -->
+  <header class="sticky top-0 z-40 bg-wa-panel/90 backdrop-blur-md border-b border-wa-border/80 px-4 py-3">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+      <a href="https://morrinacero.es/" class="flex items-center space-x-3 hover:opacity-85 transition">
+        <div class="w-10 h-10 rounded-full bg-black border-2 border-slate-700 flex items-center justify-center overflow-hidden shadow-inner select-none">
+          <div class="text-center font-black leading-none tracking-tighter text-[9px] text-white">
+            <span class="block border-b border-white pb-[1px]">MO<span class="text-[6px] text-emerald-400">CERO</span></span>
+            <span class="block pt-[1px] tracking-widest text-[8px]">RRiña</span>
+          </div>
+        </div>
+        <div>
+          <h1 class="font-bold text-sm tracking-wide text-white flex items-center gap-1.5">
+            Morriña Cero <span class="inline-block w-2 h-2 rounded-full bg-wa-green"></span>
+          </h1>
+          <p class="text-[11px] text-emerald-400 font-medium">Pontevedra & Vigo</p>
+        </div>
       </a>
-    </footer>
-  </div>
+
+      <div class="flex items-center gap-2">
+        <a href="javascript:history.back()" class="flex items-center gap-1.5 text-xs bg-wa-card hover:bg-wa-hover text-slate-200 border border-wa-border font-semibold px-3 py-1.5 rounded-full transition">
+          <i class="fa-solid fa-arrow-left text-xs"></i>
+          <span>Volver a Noticias</span>
+        </a>
+        <a href="https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 text-xs bg-wa-green hover:bg-[#1eb954] text-black font-bold px-3 py-1.5 rounded-full shadow transition">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span class="hidden sm:inline">Volver al Chat</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-8 w-full flex-grow flex flex-col justify-center space-y-6">
+
+    <!-- Cabecera del Reproductor -->
+    <section class="text-center space-y-2">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-950/50 border border-amber-800/60 text-amber-400 text-xs font-semibold">
+        <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+        <span>Archivo Multimedia · Morriña Cero</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+        Reproductor de <span class="text-amber-400">Vídeo</span> 🎬
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+        Si estás viendo esto desde el enlace interno, dale al play y sube el volumen.
+      </p>
+    </section>
+
+    <!-- Tarjeta del Reproductor -->
+    <section class="bg-wa-panel border border-wa-border rounded-2xl overflow-hidden shadow-2xl">
+      <!-- Barra superior de la tarjeta -->
+      <div class="px-5 py-3.5 border-b border-wa-border flex flex-wrap items-center justify-between gap-3 bg-wa-card/40">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="w-8 h-8 rounded-lg bg-amber-950/60 border border-amber-700/50 text-amber-400 flex items-center justify-center flex-shrink-0">
+            <i class="fa-solid fa-film text-sm"></i>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-bold text-white leading-tight">Sin Historias · Clip Exclusivo</p>
+            <p class="text-[11px] text-slate-400 font-mono truncate">VID-20260528-WA0022.mp4</p>
+          </div>
+        </div>
+        <span class="bg-amber-950/40 text-amber-300 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border border-amber-800/40">
+          9 Nominaciones
+        </span>
+      </div>
+
+      <!-- Iframe 16:9 -->
+      <div class="relative w-full aspect-video bg-black">
+        <iframe
+          src="https://mega.nz/embed/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc"
+          class="absolute inset-0 w-full h-full border-0"
+          allowfullscreen
+          allow="autoplay; fullscreen"
+        ></iframe>
+      </div>
+
+      <!-- Pie de la tarjeta -->
+      <div class="px-5 py-3.5 border-t border-wa-border flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
+        <span class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-info text-sky-400"></i>
+          Si no reproduce desde aquí, ábrelo directamente en MEGA:
+        </span>
+        <a
+          href="https://mega.nz/file/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 bg-red-600 hover:bg-red-700 text-white font-bold px-3.5 py-1.5 rounded-xl shadow transition"
+        >
+          <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+          <span>Abrir en MEGA</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (idéntico a noticias) -->
+  <footer class="bg-wa-panel border-t border-wa-border py-6 px-4 text-center text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto space-y-1">
+      <p class="font-medium text-slate-300">Morriña Cero · Grupo Social Pontevedra & Vigo</p>
+      <p class="text-[11px] text-slate-500">¿Tienes una coña o vídeo que añadir? Pásalo por el grupo.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
