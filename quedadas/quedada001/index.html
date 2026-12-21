@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quedada #001: Portugal - Parque de los Sueños | Morriña Cero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'wa-bg': '#0b141a',
+            'wa-card': '#111b21',
+            'wa-hover': '#202c33',
+            'wa-border': '#2a3942',
+            'wa-green': '#25D366',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-wa-bg text-slate-100 min-h-screen font-sans antialiased">
+
+  <!-- Cabecera / Navegación -->
+  <header class="border-b border-wa-border bg-wa-card/90 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-2 text-slate-200 hover:text-wa-green transition font-semibold text-sm">
+        <i class="fa-solid fa-arrow-left text-wa-green"></i>
+        <span>Volver a Quedadas</span>
+      </a>
+      <a href="https://morrinacero.es/" class="flex items-center gap-2 text-sm font-bold text-white hover:text-wa-green transition">
+        <i class="fa-solid fa-users text-wa-green"></i>
+        <span>Morriña Cero</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+
+    <!-- Título y badges -->
+    <section class="text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wa-card border border-wa-green/40 text-wa-green text-xs font-bold uppercase tracking-wider mb-3">
+        Quedada #001 · Realizada
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+        Portugal: <span class="text-wa-green">Parque de los Sueños</span>
+      </h1>
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-4 text-xs sm:text-sm text-slate-300">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-wa-card border border-wa-border">
+          <i class="fa-solid fa-calendar-days text-wa-green"></i>
+          Sábado 19 de diciembre
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-wa-card border border-wa-border">
+          <i class="fa-solid fa-location-dot text-wa-green"></i>
+          Cascata dos Sonhos · Sala Velvet
+        </span>
+      </div>
+    </section>
+
+    <!-- Sección de Vídeo -->
+    <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl">
+      <div class="flex items-center gap-2 mb-4">
+        <i class="fa-solid fa-video text-wa-green text-lg"></i>
+        <h2 class="text-xl font-bold text-white">Vídeo de la quedada</h2>
+      </div>
+      <div class="rounded-xl overflow-hidden bg-black border border-wa-border aspect-video flex items-center justify-center">
+        <video controls playsinline preload="metadata" class="w-full h-full object-contain">
+          <source src="imagenes/video.mp4" type="video/mp4" />
+          Tu navegador no soporta la reproducción de vídeo HTML5.
+        </video>
+      </div>
+    </section>
+
+    <!-- Galería de Fotos -->
+    <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl">
+      <div class="flex items-center justify-between gap-2 mb-5">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-images text-wa-green text-lg"></i>
+          <h2 class="text-xl font-bold text-white">Galería de fotos</h2>
+        </div>
+        <span class="text-xs text-slate-400">Pulsa en cualquier foto para ampliarla</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Foto 1 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/1000238374.jpg" alt="Pareja frente a la cascada iluminada" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+
+        <!-- Foto 2 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/1000238347.jpg" alt="Foto de grupo en Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+
+        <!-- Foto 3 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/1000238345.jpg" alt="Grupo posando bajo el arco Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Información del cartel y Menú Belchior -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+      
+      <!-- Cartel -->
+      <div class="md:col-span-5 bg-wa-card border border-wa-border rounded-2xl p-4 shadow-xl flex items-center justify-center">
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="rounded-xl overflow-hidden w-full focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/cartel.jpg" alt="Cartel Portugal te espera - Parque de los Sueños" class="w-full h-auto object-cover hover:scale-[1.01] transition" />
+        </button>
+      </div>
+
+      <!-- Detalles y Menú -->
+      <div class="md:col-span-7 bg-wa-card border border-wa-border rounded-2xl p-6 shadow-xl flex flex-col justify-between gap-6">
+        <div class="space-y-5">
+          <div>
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 mb-3">
+              <i class="fa-solid fa-utensils text-wa-green"></i>
+              <span>Menú Belchior · 30 €</span>
+            </h2>
+            <div class="space-y-3 text-sm text-slate-300">
+              <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Entradas</div>
+                <p>Alheira com arroz de feijão, Bacalhau com natas, Pica pau, Feijão à casa, rissois de carne, rissois de camarão, bolinhos de bacalhau, paté de atum, azeitona, moela, orelha fumada e queijo.</p>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Prato Principal</div>
+                <p>Bacalhau com broa acompanhado por batata à murro e legumes.</p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                  <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Sobremesa</div>
+                  <p>Rabanada acompanhada por gelado.</p>
+                </div>
+                <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                  <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Bebidas</div>
+                  <p>Vinho verde branco e tinto, vinho maduro, refrigerantes, água e café.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-wa-border">
+            <h3 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-bus text-wa-green"></i>
+              <span>Salidas de Bus y Modalidades</span>
+            </h3>
+            <p class="text-xs text-slate-400 mb-3">
+              Ida y vuelta desde <strong>Coruña, Lugo, Orense, Santiago, Pontevedra y Vigo</strong>. Cena y baile en la Sala "Velvet".
+            </p>
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Bus + Hotel + Cena</div>
+                <div class="text-base font-extrabold text-wa-green">50 €</div>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Bus + Cena</div>
+                <div class="text-base font-extrabold text-wa-green">40 €</div>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Solo Cena</div>
+                <div class="text-base font-extrabold text-wa-green">30 €</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Lightbox para ver fotos en grande -->
+  <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <button type="button" onclick="closeLightbox()" aria-label="Cerrar" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-wa-card border border-wa-border text-white hover:text-wa-green flex items-center justify-center text-xl">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()" class="max-w-full max-h-[90vh] rounded-xl shadow-2xl border border-wa-border" />
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-wa-border mt-12 py-6 text-center text-xs text-slate-500">
+    <p>© 2026 Morriña Cero · Quedada #001</p>
+  </footer>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    function openLightbox(img) {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightboxImg.src = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
