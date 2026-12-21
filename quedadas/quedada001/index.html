@@ -88,7 +88,7 @@
     </section>
 
 
-    <!-- Galería de Fotos -->
+        <!-- Galería de Fotos -->
     <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl">
       <div class="flex items-center justify-between gap-2 mb-5">
         <div class="flex items-center gap-2">
@@ -98,32 +98,33 @@
         <span class="text-xs text-slate-400">Pulsa en cualquier foto para ampliarla</span>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <!-- Foto 1 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/IMG-20261219-WA0039.jpg" alt="Foto de la quedada en Portugal" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green flex items-center justify-center">
+          <img src="imagenes/IMG-20261219-WA0039.jpg" alt="Foto de la quedada en Portugal" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
             <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
           </div>
         </button>
 
         <!-- Foto 2 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/20261219_192051.jpg" alt="Foto de la quedada en Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green flex items-center justify-center">
+          <img src="imagenes/20261219_192051.jpg" alt="Foto de la quedada en Cascata dos Sonhos" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
             <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
           </div>
         </button>
 
         <!-- Foto 3 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/20261219_192045.jpg" alt="Foto de la quedada en Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green flex items-center justify-center">
+          <img src="imagenes/20261219_192045.jpg" alt="Foto de la quedada en Cascata dos Sonhos" class="w-full h-full object-contain group-hover:scale-105 transition duration-300" />
           <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
             <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
           </div>
         </button>
       </div>
     </section>
+
 
     <!-- Información del cartel y Menú Belchior -->
     <section class="grid grid-cols-1 md:grid-cols-12 gap-6">
