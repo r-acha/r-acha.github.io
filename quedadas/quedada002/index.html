@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Vista previa para WhatsApp / Redes (Open Graph) -->
+  <meta property="og:title" content="Quedada #002: Cobrafuma en Krazzy Kray | Morriña Cero" />
+  <meta property="og:description" content="Fotos y vídeos del concierto de Cobrafuma (Droga Total Tour) en la Sala Krazzy Kray de Cambados." />
+  <meta property="og:image" content="https://morrinacero.es/quedadas/imagenes/cartel002.jpg" />
+  <meta property="og:url" content="https://morrinacero.es/quedadas/quedada002/" />
+  <meta property="og:type" content="website" />
+
+  <title>Quedada #002: Cobrafuma en Krazzy Kray | Morriña Cero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'wa-bg': '#0b141a',
+            'wa-card': '#111b21',
+            'wa-hover': '#202c33',
+            'wa-border': '#2a3942',
+            'wa-green': '#25D366',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-wa-bg text-slate-100 min-h-screen font-sans antialiased">
+
+  <!-- Cabecera / Navegación -->
+  <header class="border-b border-wa-border bg-wa-card/90 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-2 text-slate-200 hover:text-wa-green transition font-semibold text-sm">
+        <i class="fa-solid fa-arrow-left text-wa-green"></i>
+        <span>Volver a Quedadas</span>
+      </a>
+      <a href="https://morrinacero.es/" class="flex items-center gap-2 text-sm font-bold text-white hover:text-wa-green transition">
+        <i class="fa-solid fa-users text-wa-green"></i>
+        <span>Morriña Cero</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+
+    <!-- Título y badges -->
+    <section class="text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wa-card border border-wa-green/40 text-wa-green text-xs font-bold uppercase tracking-wider mb-3">
+        Quedada #002 · Realizada
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+        Cobrafuma: <span class="text-wa-green">Droga Total Tour</span>
+      </h1>
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-4 text-xs sm:text-sm text-slate-300">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-wa-card border border-wa-border">
+          <i class="fa-solid fa-calendar-days text-wa-green"></i>
+          Domingo 20 de diciembre · 19:30 h
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-wa-card border border-wa-border">
+          <i class="fa-solid fa-location-dot text-wa-green"></i>
+          Sala Krazzy Kray · Cambados
+        </span>
+      </div>
+    </section>
+
+    <!-- Sección de Vídeos (MEGA embed + enlace directo) -->
+    <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl space-y-6">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-video text-wa-green text-lg"></i>
+        <h2 class="text-xl font-bold text-white">Vídeos de la quedada</h2>
+      </div>
+
+      <!-- Vídeo 1 -->
+      <div class="space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-sm font-semibold text-slate-300">Concierto en directo</h3>
+          <a 
+            href="https://mega.nz/file/REEMPLAZAR_ID#REEMPLAZAR_CLAVE" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-wa-green hover:bg-[#1eb954] text-black font-bold text-xs transition"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>Abrir / Descargar en MEGA</span>
+          </a>
+        </div>
+        <div class="rounded-xl overflow-hidden bg-black border border-wa-border aspect-video">
+          <iframe 
+            src="https://mega.nz/embed/REEMPLAZAR_ID#REEMPLAZAR_CLAVE" 
+            class="w-full h-full border-0"
+            allowfullscreen
+            title="Vídeo 1 de la Quedada #002"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Para añadir otro vídeo, duplica el bloque de arriba con "pt-4 border-t border-wa-border" -->
+    </section>
+
+    <!-- Galería de Fotos -->
+    <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl">
+      <div class="flex items-center justify-between gap-2 mb-5">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-images text-wa-green text-lg"></i>
+          <h2 class="text-xl font-bold text-white">Galería de fotos</h2>
+        </div>
+        <span class="text-xs text-slate-400">Pulsa en cualquier foto para ampliarla</span>
+      </div>
+
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        <!-- Foto 1 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative block w-full break-inside-avoid rounded-xl overflow-hidden border border-wa-border bg-black focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/foto1.jpg" alt="Cobrafuma en directo en Krazzy Kray" class="w-full h-auto block group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+
+        <!-- Foto 2 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative block w-full break-inside-avoid rounded-xl overflow-hidden border border-wa-border bg-black focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/foto2.jpg" alt="Ambiente en la Sala Krazzy Kray de Cambados" class="w-full h-auto block group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+
+        <!-- Foto 3 -->
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative block w-full break-inside-avoid rounded-xl overflow-hidden border border-wa-border bg-black focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="imagenes/foto3.jpg" alt="Quedada Morriña Cero en Cambados" class="w-full h-auto block group-hover:scale-105 transition duration-300" />
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
+            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Información del cartel y Detalles -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+      
+      <!-- Cartel -->
+      <div class="md:col-span-5 bg-wa-card border border-wa-border rounded-2xl p-4 shadow-xl flex items-center justify-center">
+        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="rounded-xl overflow-hidden w-full focus:outline-none focus:ring-2 focus:ring-wa-green">
+          <img src="../imagenes/cartel002.jpg" alt="Cartel Quedada #002 - Cobrafuma en Krazzy Kray Cambados" class="w-full h-auto object-cover hover:scale-[1.01] transition" />
+        </button>
+      </div>
+
+      <!-- Detalles del evento -->
+      <div class="md:col-span-7 bg-wa-card border border-wa-border rounded-2xl p-6 shadow-xl flex flex-col justify-between gap-6">
+        <div class="space-y-5">
+          <div>
+            <h2 class="text-xl font-bold text-white flex items-center gap-2 mb-3">
+              <i class="fa-solid fa-guitar text-wa-green"></i>
+              <span>Detalles del concierto</span>
+            </h2>
+            <div class="space-y-3 text-sm text-slate-300">
+              <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Banda y Gira</div>
+                <p><strong>Cobrafuma</strong> en directo dentro de su gira <em>Droga Total Tour</em>.</p>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Plan de la quedada</div>
+                <p>Música en directo, copas, amigos y buen ambiente en la mítica sala Krazzy Kray.</p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                  <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Fecha y Hora</div>
+                  <p>Domingo 20 de diciembre de 2026 · 19:30 h.</p>
+                </div>
+                <div class="bg-wa-bg border border-wa-border rounded-xl p-3.5">
+                  <div class="text-wa-green font-semibold text-xs uppercase tracking-wider mb-1">Lugar</div>
+                  <p>Sala Krazzy Kray, Cambados (Pontevedra).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-wa-border">
+            <h3 class="text-sm font-bold text-white mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-circle-info text-wa-green"></i>
+              <span>Resumen</span>
+            </h3>
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Apertura</div>
+                <div class="text-base font-extrabold text-wa-green">19:30 h</div>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Sala</div>
+                <div class="text-base font-extrabold text-wa-green">Krazzy Kray</div>
+              </div>
+              <div class="bg-wa-bg border border-wa-border rounded-lg p-2">
+                <div class="text-[11px] text-slate-400">Localidad</div>
+                <div class="text-base font-extrabold text-wa-green">Cambados</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Lightbox para ver fotos en grande -->
+  <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <button type="button" onclick="closeLightbox()" aria-label="Cerrar" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-wa-card border border-wa-border text-white hover:text-wa-green flex items-center justify-center text-xl">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()" class="max-w-full max-h-[90vh] rounded-xl shadow-2xl border border-wa-border" />
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="border-t border-wa-border mt-12 py-6 text-center text-xs text-slate-500">
+    <p>© 2026 Morriña Cero · Quedada #002</p>
+  </footer>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    function openLightbox(img) {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightboxImg.src = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
