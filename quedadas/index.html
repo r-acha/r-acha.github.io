@@ -32,8 +32,8 @@
         <span>Volver a Morriña Cero</span>
       </a>
       <div class="flex items-center gap-2 text-sm font-bold text-white">
-        <i class="fa-solid fa-users text-wa-green"></i>
-        <span>Quedadas</span>
+        <i class="fa-solid fa-images text-wa-green"></i>
+        <span>Álbum de Quedadas</span>
       </div>
     </div>
   </header>
@@ -44,108 +44,48 @@
     <!-- Título de la página -->
     <div class="text-center mb-10">
       <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wa-card border border-wa-border text-wa-green text-xs font-semibold uppercase tracking-wider mb-3">
-        <i class="fa-solid fa-compass"></i> Próximos planes del grupo
+        <i class="fa-solid fa-camera-retro"></i> Fotos y vídeos
       </span>
       <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-        Quedadas <span class="text-wa-green">Morriña Cero</span>
+        Últimas <span class="text-wa-green">Quedadas</span>
       </h1>
       <p class="text-slate-400 mt-2 text-sm sm:text-base max-w-xl mx-auto">
-        Escapadas, cenas, rutas y fiestas organizadas por la comunidad. Pulsa en cada quedada para ver todos los detalles, horarios y menú.
+        Pulsa en cada cartel para abrir el álbum de fotos y vídeos.
       </p>
     </div>
 
-    <!-- Grid de Quedadas -->
-    <div class="grid grid-cols-1 gap-6">
+    <!-- Grid de Álbumes (se adapta solo al añadir más quedadas) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-      <!-- Quedada 001: Portugal - Parque de los Sueños -->
-      <article class="bg-wa-card border border-wa-border rounded-2xl overflow-hidden shadow-xl hover:border-wa-green/50 transition group">
-        <div class="grid grid-cols-1 md:grid-cols-12">
-          
-          <!-- Imagen del cartel -->
-          <div class="md:col-span-5 bg-black/40 relative overflow-hidden flex items-center justify-center">
-            <img 
-              src="imagenes/cartel001.jpg" 
-              alt="Cartel Portugal te espera - Parque de los Sueños" 
-              class="w-full h-full object-cover max-h-[420px] md:max-h-full group-hover:scale-[1.02] transition duration-300"
-            />
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/75 border border-wa-green/40 text-wa-green text-xs font-bold backdrop-blur-sm">
-              #001
-            </span>
-          </div>
-
-          <!-- Información -->
-          <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5">
-            <div>
-              <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300 mb-3">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-wa-hover border border-wa-border">
-                  <i class="fa-solid fa-calendar-days text-wa-green"></i>
-                  Sábado 19 de diciembre
-                </span>
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-wa-hover border border-wa-border">
-                  <i class="fa-solid fa-location-dot text-wa-green"></i>
-                  Portugal · Sala Velvet
-                </span>
-              </div>
-
-              <h2 class="text-2xl font-extrabold text-white mb-2">
-                Portugal te espera: Parque de los Sueños
-              </h2>
-              <p class="text-slate-300 text-sm leading-relaxed mb-5">
-                Escapada al <strong>Parque de los Sueños</strong> con <strong>cena y baile en la sala "Velvet"</strong> (Menú Belchior). Salidas de bus ida y vuelta desde Coruña, Lugo, Orense, Santiago, Pontevedra y Vigo.
-              </p>
-
-              <!-- Opciones de precio -->
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
-                <div class="bg-wa-bg border border-wa-border rounded-xl p-3 text-center">
-                  <div class="text-xs text-slate-400">Bus + Alojamiento + Cena</div>
-                  <div class="text-xl font-extrabold text-wa-green mt-0.5">50 €</div>
-                </div>
-                <div class="bg-wa-bg border border-wa-border rounded-xl p-3 text-center">
-                  <div class="text-xs text-slate-400">Bus + Cena</div>
-                  <div class="text-xl font-extrabold text-wa-green mt-0.5">40 €</div>
-                </div>
-                <div class="bg-wa-bg border border-wa-border rounded-xl p-3 text-center">
-                  <div class="text-xs text-slate-400">Solo Cena</div>
-                  <div class="text-xl font-extrabold text-wa-green mt-0.5">30 €</div>
-                </div>
-              </div>
-
-              <div class="text-xs text-slate-400 flex items-center gap-2">
-                <i class="fa-solid fa-mobile-screen-button text-wa-green"></i>
-                <span>Bizum del <strong>12 al 15 de diciembre</strong> · Más información: Administrador</span>
-              </div>
-            </div>
-
-            <!-- Botón de enlace a quedada001 -->
-            <div class="pt-4 border-t border-wa-border flex flex-col sm:flex-row gap-3">
-              <a 
-                href="quedada001/" 
-                class="w-full sm:w-auto px-6 py-3 bg-wa-green hover:bg-[#1eb954] text-black font-extrabold text-sm rounded-full shadow-lg hover:shadow-wa-green/20 transition transform active:scale-95 inline-flex items-center justify-center gap-2"
-              >
-                <i class="fa-solid fa-circle-info"></i>
-                <span>Ver detalles y menú</span>
-              </a>
-              <a 
-                href="https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?s=sh&p=a&iam=2" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto px-6 py-3 bg-wa-hover hover:bg-wa-border text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition inline-flex items-center justify-center gap-2"
-              >
-                <i class="fa-brands fa-whatsapp text-wa-green text-base"></i>
-                <span>Preguntar en el grupo</span>
-              </a>
-            </div>
-          </div>
-
+      <!-- Quedada 001 -->
+      <a 
+        href="quedada001/" 
+        class="group relative block bg-wa-card border border-wa-border rounded-2xl overflow-hidden shadow-xl hover:border-wa-green/60 hover:shadow-wa-green/10 transition"
+      >
+        <img 
+          src="imagenes/cartel001.jpg" 
+          alt="Quedada #001 - Portugal: Parque de los Sueños" 
+          class="w-full h-full object-cover aspect-[3/4] group-hover:scale-[1.03] transition duration-300"
+        />
+        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/75 border border-wa-green/40 text-wa-green text-xs font-bold backdrop-blur-sm">
+          #001
+        </span>
+        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4 flex items-center justify-between">
+          <span class="text-white font-bold text-sm">Ver fotos y vídeo</span>
+          <span class="w-8 h-8 rounded-full bg-wa-green text-black flex items-center justify-center group-hover:translate-x-0.5 transition">
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </span>
         </div>
-      </article>
+      </a>
+
+      <!-- Para añadir una nueva quedada en el futuro, copia el bloque <a> de arriba cambiando quedada002/ y cartel002.jpg -->
 
     </div>
   </main>
 
   <!-- Pie de página -->
   <footer class="border-t border-wa-border mt-12 py-6 text-center text-xs text-slate-500">
-    <p>© 2026 Morriña Cero · Sección de Quedadas</p>
+    <p>© 2026 Morriña Cero · Álbum de Quedadas</p>
   </footer>
 
 </body>
