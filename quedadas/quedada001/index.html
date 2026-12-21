@@ -60,17 +60,30 @@
       </div>
     </section>
 
-    <!-- Sección de Vídeo -->
+    <!-- Sección de Vídeo (MEGA embed + enlace directo) -->
     <section class="bg-wa-card border border-wa-border rounded-2xl p-5 sm:p-6 shadow-xl">
-      <div class="flex items-center gap-2 mb-4">
-        <i class="fa-solid fa-video text-wa-green text-lg"></i>
-        <h2 class="text-xl font-bold text-white">Vídeo de la quedada</h2>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-video text-wa-green text-lg"></i>
+          <h2 class="text-xl font-bold text-white">Vídeo de la quedada</h2>
+        </div>
+        <a 
+          href="https://mega.nz/file/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-wa-green hover:bg-[#1eb954] text-black font-bold text-xs transition"
+        >
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          <span>Abrir / Descargar en MEGA</span>
+        </a>
       </div>
-      <div class="rounded-xl overflow-hidden bg-black border border-wa-border aspect-video flex items-center justify-center">
-        <video controls playsinline preload="metadata" class="w-full h-full object-contain">
-          <source src="imagenes/video.mp4" type="video/mp4" />
-          Tu navegador no soporta la reproducción de vídeo HTML5.
-        </video>
+      <div class="rounded-xl overflow-hidden bg-black border border-wa-border aspect-video">
+        <iframe 
+          src="https://mega.nz/embed/vZ8VFbTA#Na16IldICz0TTmlbCG4m7Bfcc5TZGu-xnGQIMz3B9zc" 
+          class="w-full h-full border-0"
+          allowfullscreen
+          title="Vídeo de la Quedada #001"
+        ></iframe>
       </div>
     </section>
 
@@ -84,10 +97,10 @@
         <span class="text-xs text-slate-400">Pulsa en cualquier foto para ampliarla</span>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <!-- Foto 1 -->
         <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/1000238374.jpg" alt="Pareja frente a la cascada iluminada" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <img src="imagenes/IMG-20261219-WA0039.jpg" alt="Foto de la quedada en Portugal" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
           <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
             <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
           </div>
@@ -95,15 +108,7 @@
 
         <!-- Foto 2 -->
         <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/1000238347.jpg" alt="Foto de grupo en Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
-          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
-            <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
-          </div>
-        </button>
-
-        <!-- Foto 3 -->
-        <button type="button" onclick="openLightbox(this.querySelector('img'))" class="group relative rounded-xl overflow-hidden border border-wa-border bg-black/40 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-wa-green">
-          <img src="imagenes/1000238345.jpg" alt="Grupo posando bajo el arco Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
+          <img src="imagenes/20261219_192051.heic" alt="Foto de la quedada en Cascata dos Sonhos" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300" />
           <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition flex items-center justify-center">
             <i class="fa-solid fa-magnifying-glass-plus text-white text-2xl opacity-0 group-hover:opacity-100 transition"></i>
           </div>
