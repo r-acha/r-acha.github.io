@@ -800,16 +800,25 @@
             </div>
           </div>
 
-          <div class="pt-2 border-t border-wa-border/60 flex gap-2">
-            <button onclick="abrirBromaNoDessert()" class="flex-1 py-2 px-3 rounded-xl bg-red-600 hover:bg-red-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
-              <i class="fa-solid fa-bullhorn"></i> Desmentir en WhatsApp
-            </button>
-            <button onclick="mostrarToast('Maldito Roberto: ¡Para el primer semestre la tenéis lista! 🎤🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
-              <i class="fa-solid fa-face-laugh-beam"></i> Reírse
-            </button>
+          <!-- Botones -->
+          <div class="pt-2 border-t border-wa-border/60 flex flex-col gap-2">
+            <!-- Nuevo botón de YouTube -->
+            <a href="TU_ENLACE_DE_YOUTUBE_AQUI" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-[#FF0000] hover:bg-red-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-2 shadow-md">
+              <i class="fa-brands fa-youtube text-base"></i> Ver adelanto en YouTube
+            </a>
+            
+            <div class="flex gap-2">
+              <button onclick="abrirBromaNoDessert()" class="flex-1 py-2 px-3 rounded-xl bg-red-600/90 hover:bg-red-700 text-white text-center text-xs font-bold transition flex items-center justify-center gap-1.5 shadow">
+                <i class="fa-solid fa-bullhorn"></i> Desmentir en WhatsApp
+              </button>
+              <button onclick="mostrarToast('Maldito Roberto: ¡Para el primer semestre la tenéis lista! 🎤🤣')" class="py-2 px-3 rounded-xl bg-wa-card hover:bg-wa-hover text-slate-300 text-xs font-semibold transition border border-wa-border">
+                <i class="fa-solid fa-face-laugh-beam"></i> Reírse
+              </button>
+            </div>
           </div>
         </div>
       </article>
+
 
       <!-- TARJETA 7: FAKE - GRAND THEFT AUTO MEIS -->
       <article class="bg-wa-panel border border-orange-900/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between relative">
