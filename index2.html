@@ -54,6 +54,118 @@
     .tab-btn-custom.active .tab-icon { color: #050505 !important; opacity: 1 !important; }
   </style>
 </head>
+
+    <!-- Efecto de nieve ligero -->
+  <canvas id="nieve-canvas" class="fixed inset-0 pointer-events-none z-50" aria-hidden="true"></canvas>
+  <script>
+    (function () {
+      const canvas = document.getElementById('nieve-canvas');
+      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const ctx = canvas.getContext('2d');
+      let w, h, copos = [];
+      // Menos copos en móvil para que vaya fluido
+      const cantidad = window.innerWidth < 640 ? 28 : 55;
+
+      function redimensionar() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      }
+
+      function crearCopos() {
+        copos = Array.from({ length: cantidad }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 2.2 + 0.8,      // tamaño
+          v: Math.random() * 0.8 + 0.35,     // velocidad caída
+          d: (Math.random() - 0.5) * 0.4,    // deriva lateral
+          o: Math.random() * 0.5 + 0.25      // opacidad
+        }));
+      }
+
+      function animar() {
+        if (!document.hidden) {
+          ctx.clearRect(0, 0, w, h);
+          for (const c of copos) {
+            ctx.beginPath();
+            ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255, 255, 255, ${c.o})`;
+            ctx.fill();
+
+            c.y += c.v;
+            c.x += c.d;
+
+            if (c.y > h) { c.y = -5; c.x = Math.random() * w; }
+            if (c.x > w) c.x = 0;
+            if (c.x < 0) c.x = w;
+          }
+        }
+        requestAnimationFrame(animar);
+      }
+
+      window.addEventListener('resize', redimensionar);
+      redimensionar();
+      crearCopos();
+      animar();
+    })();
+  </script>
+
+    <!-- Efecto de nieve ligero -->
+  <canvas id="nieve-canvas" class="fixed inset-0 pointer-events-none z-50" aria-hidden="true"></canvas>
+  <script>
+    (function () {
+      const canvas = document.getElementById('nieve-canvas');
+      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const ctx = canvas.getContext('2d');
+      let w, h, copos = [];
+      // Menos copos en móvil para que vaya fluido
+      const cantidad = window.innerWidth < 640 ? 28 : 55;
+
+      function redimensionar() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      }
+
+      function crearCopos() {
+        copos = Array.from({ length: cantidad }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 2.2 + 0.8,      // tamaño
+          v: Math.random() * 0.8 + 0.35,     // velocidad caída
+          d: (Math.random() - 0.5) * 0.4,    // deriva lateral
+          o: Math.random() * 0.5 + 0.25      // opacidad
+        }));
+      }
+
+      function animar() {
+        if (!document.hidden) {
+          ctx.clearRect(0, 0, w, h);
+          for (const c of copos) {
+            ctx.beginPath();
+            ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255, 255, 255, ${c.o})`;
+            ctx.fill();
+
+            c.y += c.v;
+            c.x += c.d;
+
+            if (c.y > h) { c.y = -5; c.x = Math.random() * w; }
+            if (c.x > w) c.x = 0;
+            if (c.x < 0) c.x = w;
+          }
+        }
+        requestAnimationFrame(animar);
+      }
+
+      window.addEventListener('resize', redimensionar);
+      redimensionar();
+      crearCopos();
+      animar();
+    })();
+  </script>
+
+  
 <body class="bg-wa-dark text-slate-100 font-sans min-h-screen flex flex-col">
 
   <!-- Top Navigation Bar -->
