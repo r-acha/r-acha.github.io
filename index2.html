@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Vista previa para WhatsApp / Redes (Open Graph) -->
+    <!-- Vista previa para WhatsApp / Redes (Open Graph) -->
   <meta property="og:title" content="Morriña Cero | Quedadas y Agenda Cultural Pontevedra & Vigo" />
   <meta property="og:description" content="Grupo para gente de Pontevedra y Vigo. Quedadas, cenas, rutas, buen rollo y agenda cultural 2026–2027." />
   <meta property="og:image" content="https://morrinacero.es/logo.jpg" />
@@ -54,118 +54,6 @@
     .tab-btn-custom.active .tab-icon { color: #050505 !important; opacity: 1 !important; }
   </style>
 </head>
-
-    <!-- Efecto de nieve ligero -->
-  <canvas id="nieve-canvas" class="fixed inset-0 pointer-events-none z-50" aria-hidden="true"></canvas>
-  <script>
-    (function () {
-      const canvas = document.getElementById('nieve-canvas');
-      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-      const ctx = canvas.getContext('2d');
-      let w, h, copos = [];
-      // Menos copos en móvil para que vaya fluido
-      const cantidad = window.innerWidth < 640 ? 28 : 55;
-
-      function redimensionar() {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-      }
-
-      function crearCopos() {
-        copos = Array.from({ length: cantidad }, () => ({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 2.2 + 0.8,      // tamaño
-          v: Math.random() * 0.8 + 0.35,     // velocidad caída
-          d: (Math.random() - 0.5) * 0.4,    // deriva lateral
-          o: Math.random() * 0.5 + 0.25      // opacidad
-        }));
-      }
-
-      function animar() {
-        if (!document.hidden) {
-          ctx.clearRect(0, 0, w, h);
-          for (const c of copos) {
-            ctx.beginPath();
-            ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(255, 255, 255, ${c.o})`;
-            ctx.fill();
-
-            c.y += c.v;
-            c.x += c.d;
-
-            if (c.y > h) { c.y = -5; c.x = Math.random() * w; }
-            if (c.x > w) c.x = 0;
-            if (c.x < 0) c.x = w;
-          }
-        }
-        requestAnimationFrame(animar);
-      }
-
-      window.addEventListener('resize', redimensionar);
-      redimensionar();
-      crearCopos();
-      animar();
-    })();
-  </script>
-
-    <!-- Efecto de nieve ligero -->
-  <canvas id="nieve-canvas" class="fixed inset-0 pointer-events-none z-50" aria-hidden="true"></canvas>
-  <script>
-    (function () {
-      const canvas = document.getElementById('nieve-canvas');
-      if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-      const ctx = canvas.getContext('2d');
-      let w, h, copos = [];
-      // Menos copos en móvil para que vaya fluido
-      const cantidad = window.innerWidth < 640 ? 28 : 55;
-
-      function redimensionar() {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-      }
-
-      function crearCopos() {
-        copos = Array.from({ length: cantidad }, () => ({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 2.2 + 0.8,      // tamaño
-          v: Math.random() * 0.8 + 0.35,     // velocidad caída
-          d: (Math.random() - 0.5) * 0.4,    // deriva lateral
-          o: Math.random() * 0.5 + 0.25      // opacidad
-        }));
-      }
-
-      function animar() {
-        if (!document.hidden) {
-          ctx.clearRect(0, 0, w, h);
-          for (const c of copos) {
-            ctx.beginPath();
-            ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(255, 255, 255, ${c.o})`;
-            ctx.fill();
-
-            c.y += c.v;
-            c.x += c.d;
-
-            if (c.y > h) { c.y = -5; c.x = Math.random() * w; }
-            if (c.x > w) c.x = 0;
-            if (c.x < 0) c.x = w;
-          }
-        }
-        requestAnimationFrame(animar);
-      }
-
-      window.addEventListener('resize', redimensionar);
-      redimensionar();
-      crearCopos();
-      animar();
-    })();
-  </script>
-
-  
 <body class="bg-wa-dark text-slate-100 font-sans min-h-screen flex flex-col">
 
   <!-- Top Navigation Bar -->
@@ -229,6 +117,7 @@
           Grupo para gente de Pontevedra y Vigo. Aquí venimos a conocer gente, echar unas risas, hacer planes y disfrutar.
           <span class="block mt-1 font-semibold text-slate-200">Sin malos rollos, sin dramas. 😎</span>
         </p>
+        <div
       </div>
     </section>
 
@@ -266,26 +155,28 @@
           </div>
         </div>
         <div class="pt-3 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3">
-          <a href="https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?s=sh&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3 bg-wa-green hover:bg-[#1eb954] text-black font-extrabold text-sm sm:text-base rounded-full shadow-lg hover:shadow-wa-green/20 transition transform active:scale-95 inline-flex items-center justify-center gap-2 whitespace-nowrap">
-            <i class="fa-brands fa-whatsapp text-xl leading-none shrink-0"></i>
-            <span class="leading-none">Unirme al Grupo de WhatsApp</span>
-          </a>
+  <a href="https://chat.whatsapp.com/EZTUXgbeTtEDyrQSPSFP5s?s=sh&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3 bg-wa-green hover:bg-[#1eb954] text-black font-extrabold text-sm sm:text-base rounded-full shadow-lg hover:shadow-wa-green/20 transition transform active:scale-95 inline-flex items-center justify-center gap-2 whitespace-nowrap">
+    <i class="fa-brands fa-whatsapp text-xl leading-none shrink-0"></i>
+    <span class="leading-none">Unirme al Grupo de WhatsApp</span>
+  </a>
 
-          <a href="#agenda-seccion" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
-            <i class="fa-solid fa-calendar-days text-wa-green"></i>
-            <span>Consultar Agenda 2026–2027</span>
-          </a>
+  <a href="#agenda-seccion" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
+    <i class="fa-solid fa-calendar-days text-wa-green"></i>
+    <span>Consultar Agenda 2026–2027</span>
+  </a>
 
-          <a href="https://morrinacero.es/noticias/" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
-            <i class="fa-solid fa-newspaper text-wa-green"></i>
-            <span>Noticias</span>
-          </a>
+  <a href="https://morrinacero.es/noticias/" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
+    <i class="fa-solid fa-newspaper text-wa-green"></i>
+    <span>Noticias</span>
+  </a>
 
-          <a href="https://morrinacero.es/quedadas/" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
-            <i class="fa-solid fa-users text-wa-green"></i>
-            <span>Últimas Quedadas</span>
-          </a>
-        </div>
+  <a href="https://morrinacero.es/quedadas/" class="w-full sm:w-auto px-6 py-3 bg-wa-card hover:bg-wa-hover text-slate-200 font-semibold text-sm rounded-full border border-wa-border transition flex items-center justify-center gap-2">
+    <i class="fa-solid fa-users text-wa-green"></i>
+    <span>Últimas Quedadas</span>
+  </a>
+</div>
+
+
       </div>
     </section>
 
@@ -403,37 +294,6 @@
   <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-wa-card border border-wa-green/60 text-white px-4 py-2.5 rounded-xl shadow-2xl flex items-center gap-2.5 text-xs">
     <i class="fa-solid fa-circle-check text-wa-green text-sm"></i>
     <span id="toastMsg">Enlace copiado con éxito</span>
-  </div>
-
-  <!-- Modal Aviso Inicial Navidad -->
-  <div id="modalNavidad" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-wa-panel border border-wa-green/40 w-full max-w-md rounded-2xl p-6 shadow-2xl space-y-4 text-center relative overflow-hidden">
-      <div class="absolute -top-10 -right-10 w-32 h-32 bg-red-500/10 rounded-full blur-2xl pointer-events-none"></div>
-      <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-wa-green/10 rounded-full blur-2xl pointer-events-none"></div>
-
-      <button onclick="cerrarModalNavidad()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1 text-lg" aria-label="Cerrar aviso">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="mx-auto w-16 h-16 rounded-full bg-red-500/15 border border-red-400/30 flex items-center justify-center text-3xl shadow-inner">
-        🎄
-      </div>
-
-      <div class="space-y-2 relative z-10">
-        <h3 class="text-2xl font-extrabold text-white tracking-tight">
-          ¡Feliz Navidad, <span class="text-wa-green">Morriña Cero</span>!
-        </h3>
-        <p class="text-sm text-slate-300 leading-relaxed">
-          Que estas fiestas estén llenas de risas, buenos planes y cero morriña. ¡Gracias por formar parte de este grupo y brindar por un 2027 cargado de quedadas por Pontevedra y Vigo! 🥂✨
-        </p>
-      </div>
-
-      <div class="pt-2 relative z-10">
-        <button onclick="cerrarModalNavidad()" class="w-full py-3 px-6 rounded-full bg-wa-green hover:bg-[#1eb954] text-black font-extrabold text-sm transition shadow-lg hover:shadow-wa-green/20 transform active:scale-95">
-          ¡Igualmente! Ver la web 🍻
-        </button>
-      </div>
-    </div>
   </div>
 
   <!-- Modal Instrucciones para apuntarse -->
@@ -1201,24 +1061,6 @@
       }
     }
 
-    function abrirModalNavidad() {
-      if (sessionStorage.getItem('avisoNavidadVisto')) return;
-      const modal = document.getElementById('modalNavidad');
-      if (modal) {
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-      }
-    }
-
-    function cerrarModalNavidad() {
-      const modal = document.getElementById('modalNavidad');
-      if (modal) {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-        sessionStorage.setItem('avisoNavidadVisto', 'true');
-      }
-    }
-
     function abrirModalReglas() {
       document.getElementById('modalReglas').classList.remove('hidden');
       document.getElementById('modalReglas').classList.add('flex');
@@ -1330,14 +1172,12 @@
       if (e.key === 'Escape') {
         cerrarModalReglas();
         cerrarModalEvento();
-        cerrarModalNavidad();
       }
     });
 
     window.addEventListener('DOMContentLoaded', () => {
       cargarAgendaTXT();
       cargarQuedadasTXT();
-      abrirModalNavidad();
     });
   </script>
 </body>
