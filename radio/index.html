@@ -3,26 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- Vista previa para WhatsApp / redes -->
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://morrinacero.es/radio" />
-<meta property="og:title" content="Morriña Cero · Radio 24/7" />
-<meta property="og:description" content="Escucha música en directo desde Cambados · Rías Baixas." />
-<meta property="og:image" content="https://morrinacero.es/radio/icono.jpg" />
-<meta property="og:image:type" content="image/png" />
-<meta property="og:image:width" content="512" />
-<meta property="og:image:height" content="512" />
+  <!-- Vista previa para WhatsApp / redes -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://morrinacero.es/radio" />
+  <meta property="og:title" content="Morriña Cero · Radio 24/7" />
+  <meta property="og:description" content="Escucha música en directo desde Cambados · Rías Baixas." />
+  <meta property="og:image" content="https://morrinacero.es/radio/icono.jpg" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
 
-<!-- Icono de pestaña / móvil -->
-<link rel="icon" type="image/png" href="https://morrinacero.es/radio/icono.png" />
-<link rel="apple-touch-icon" href="https://morrinacero.es/radio/icono.png" />
+  <!-- Icono de pestaña / móvil -->
+  <link rel="icon" type="image/png" href="https://morrinacero.es/radio/icono.png" />
+  <link rel="apple-touch-icon" href="https://morrinacero.es/radio/icono.png" />
 
   <title>Morriña Cero · Radio</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="min-h-screen bg-slate-950 text-slate-100 flex items-center justify-center p-4">
+<body class="relative min-h-screen w-full overflow-hidden bg-slate-950 text-slate-100 flex items-center justify-center p-4">
 
-  <main class="w-full max-w-md rounded-3xl bg-slate-900/90 border border-slate-800 shadow-2xl overflow-hidden">
+  <!-- Lienzo visualizador a pantalla completa -->
+  <canvas id="visualizer" class="fixed inset-0 w-full h-full z-0 pointer-events-none"></canvas>
+
+  <!-- Resplandor ambiental que late con los bajos -->
+  <div id="bass-glow" class="fixed inset-0 z-0 pointer-events-none transition-transform duration-75 opacity-40"
+       style="background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.28) 0%, rgba(2, 6, 23, 0) 60%);"></div>
+
+  <!-- Tarjeta flotante con efecto cristal (backdrop-blur) -->
+  <main class="relative z-10 w-full max-w-md rounded-3xl bg-slate-900/70 backdrop-blur-xl border border-slate-700/60 shadow-2xl overflow-hidden">
     <!-- Cabecera -->
     <div class="p-6 pb-4 bg-gradient-to-b from-emerald-950/50 to-transparent">
       <div class="flex items-center justify-between">
@@ -36,36 +44,24 @@
       <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-white">
         Morriña Cero <span class="text-emerald-400">Radio</span>
       </h1>
-      <p class="mt-1 text-sm text-slate-400">
+      <p class="mt-1 text-sm text-slate-300/80">
         Emisión continua desde Cambados · Rías Baixas
       </p>
     </div>
 
-    <!-- Ecualizador visual -->
-    <div class="px-6 py-4 flex items-center justify-center">
-      <div id="bars" class="flex items-end gap-1.5 h-12 opacity-40 transition-opacity duration-300">
-        <span class="w-1.5 h-4 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-8 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-5 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-10 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-6 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-9 bg-emerald-400 rounded-full"></span>
-        <span class="w-1.5 h-4 bg-emerald-400 rounded-full"></span>
-      </div>
-    </div>
-
     <!-- Canción actual y oyentes -->
-    <div class="px-6 pb-4 text-center">
-      <p class="text-[11px] uppercase tracking-wider text-slate-500">Sonando ahora</p>
-      <p id="now-playing" class="mt-1 text-sm font-semibold text-emerald-300 truncate">
+    <div class="px-6 py-4 text-center">
+      <p class="text-[11px] uppercase tracking-wider text-slate-400">Sonando ahora</p>
+      <p id="now-playing" class="mt-1 text-base font-semibold text-emerald-300 truncate">
         Cargando...
       </p>
-      <p id="listeners" class="mt-0.5 text-xs text-slate-500"></p>
+      <p id="listeners" class="mt-0.5 text-xs text-slate-400"></p>
     </div>
 
     <!-- Controles principales -->
     <div class="px-6 pb-6 space-y-5">
-      <audio id="radio-player" preload="none">
+      <!-- crossorigin="anonymous" es necesario para leer las frecuencias de audio -->
+      <audio id="radio-player" preload="none" crossorigin="anonymous">
         <source src="https://fragrant-bar-0ece.robertoachapaz.workers.dev/" type="audio/mpeg" />
       </audio>
 
@@ -84,7 +80,7 @@
 
       <!-- Volumen -->
       <div class="flex items-center gap-3">
-        <span class="text-xs text-slate-400 w-10">Vol.</span>
+        <span class="text-xs text-slate-300 w-10">Vol.</span>
         <input
           id="volume"
           type="range"
@@ -94,12 +90,12 @@
           value="0.85"
           class="w-full accent-emerald-400 cursor-pointer"
         />
-        <span id="vol-label" class="text-xs text-slate-400 w-9 text-right">85%</span>
+        <span id="vol-label" class="text-xs text-slate-300 w-9 text-right">85%</span>
       </div>
 
       <!-- Enlace alternativo para VLC / apps externas -->
-      <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-        <span class="text-slate-500">¿Prefieres VLC o app móvil?</span>
+      <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs">
+        <span class="text-slate-400">¿Prefieres VLC o app móvil?</span>
         <a
           href="https://fragrant-bar-0ece.robertoachapaz.workers.dev/radio.m3u"
           class="text-emerald-400 hover:text-emerald-300 font-semibold underline underline-offset-4"
@@ -118,29 +114,125 @@
     const playLabel = document.getElementById('play-label');
     const statusDot = document.getElementById('status-dot');
     const statusText = document.getElementById('status-text');
-    const bars = document.getElementById('bars');
     const volume = document.getElementById('volume');
     const volLabel = document.getElementById('vol-label');
     const nowPlayingEl = document.getElementById('now-playing');
     const listenersEl = document.getElementById('listeners');
+    const canvas = document.getElementById('visualizer');
+    const ctx = canvas.getContext('2d');
+    const bassGlow = document.getElementById('bass-glow');
+
+    let audioCtx = null;
+    let analyser = null;
+    let dataArray = null;
+    let isPlaying = false;
+    let useRealAudio = false;
+    let time = 0;
 
     audio.volume = volume.value;
 
-    function setPlayingUI(isPlaying) {
-      playIcon.classList.toggle('hidden', isPlaying);
-      pauseIcon.classList.toggle('hidden', !isPlaying);
-      playLabel.textContent = isPlaying ? 'Pausar emisión' : 'Escuchar en directo';
-      statusText.textContent = isPlaying ? 'En directo' : 'En pausa';
-      statusDot.className = isPlaying
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function initAudioAnalyser() {
+      if (audioCtx) {
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return;
+      }
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContext();
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 128; // 64 bandas de frecuencia
+        analyser.smoothingTimeConstant = 0.82;
+
+        const source = audioCtx.createMediaElementSource(audio);
+        source.connect(analyser);
+        analyser.connect(audioCtx.destination);
+
+        dataArray = new Uint8Array(analyser.frequencyBinCount);
+        useRealAudio = true;
+      } catch (e) {
+        useRealAudio = false;
+      }
+    }
+
+    function drawVisualizer() {
+      requestAnimationFrame(drawVisualizer);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const barCount = 64;
+      const barWidth = canvas.width / barCount;
+      let bassEnergy = 0;
+
+      if (isPlaying && useRealAudio && analyser) {
+        analyser.getByteFrequencyData(dataArray);
+        // Comprobación rápida: si el stream bloquea CORS, todo vendrá a 0
+        const sum = dataArray.reduce((a, b) => a + b, 0);
+        if (sum > 0) {
+          for (let i = 0; i < barCount; i++) {
+            const value = dataArray[i] || 0;
+            if (i < 8) bassEnergy += value;
+            const percent = value / 255;
+            const barHeight = percent * canvas.height * 0.65;
+            drawBar(i, barWidth, barHeight, percent);
+          }
+          const scale = 1 + (bassEnergy / (8 * 255)) * 0.45;
+          bassGlow.style.transform = `scale(${scale})`;
+          bassGlow.style.opacity = 0.35 + (bassEnergy / (8 * 255)) * 0.55;
+          return;
+        }
+      }
+
+      // Modo respaldo / en pausa (onda ambiental suave si está en pausa o si CORS impide leer)
+      time += isPlaying ? 0.06 : 0.015;
+      for (let i = 0; i < barCount; i++) {
+        const wave = Math.sin(i * 0.25 + time) * Math.cos(i * 0.1 - time * 0.7);
+        const amplitude = isPlaying ? 0.38 : 0.08;
+        const percent = Math.max(0.03, Math.abs(wave) * amplitude + (isPlaying ? 0.05 : 0.01));
+        const barHeight = percent * canvas.height * 0.6;
+        drawBar(i, barWidth, barHeight, percent);
+      }
+      const idleScale = 1 + Math.sin(time * 2) * (isPlaying ? 0.15 : 0.04);
+      bassGlow.style.transform = `scale(${idleScale})`;
+      bassGlow.style.opacity = isPlaying ? 0.55 : 0.25;
+    }
+
+    function drawBar(i, barWidth, barHeight, percent) {
+      const x = i * barWidth;
+      const y = canvas.height - barHeight;
+
+      const gradient = ctx.createLinearGradient(0, canvas.height, 0, y);
+      gradient.addColorStop(0, `rgba(16, 185, 129, ${0.25 + percent * 0.55})`);
+      gradient.addColorStop(0.6, `rgba(52, 211, 153, ${0.4 + percent * 0.4})`);
+      gradient.addColorStop(1, `rgba(167, 243, 208, ${0.65})`);
+
+      ctx.fillStyle = gradient;
+      // Dejamos un pequeño hueco entre barras para un look más limpio
+      ctx.fillRect(x + 1, y, Math.max(1, barWidth - 3), barHeight);
+    }
+
+    drawVisualizer();
+
+    function setPlayingUI(playing) {
+      isPlaying = playing;
+      playIcon.classList.toggle('hidden', playing);
+      pauseIcon.classList.toggle('hidden', !playing);
+      playLabel.textContent = playing ? 'Pausar emisión' : 'Escuchar en directo';
+      statusText.textContent = playing ? 'En directo' : 'En pausa';
+      statusDot.className = playing
         ? 'h-2 w-2 rounded-full bg-emerald-400 animate-pulse'
         : 'h-2 w-2 rounded-full bg-slate-500';
-      bars.classList.toggle('opacity-100', isPlaying);
-      bars.classList.toggle('opacity-40', !isPlaying);
     }
 
     playBtn.addEventListener('click', () => {
       if (audio.paused) {
         statusText.textContent = 'Conectando...';
+        initAudioAnalyser();
         audio.load();
         audio.play()
           .then(() => setPlayingUI(true))
@@ -176,6 +268,6 @@
   </script>
 
   <script data-goatcounter="https://morrinacero.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
