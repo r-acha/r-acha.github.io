@@ -405,37 +405,6 @@
     <span id="toastMsg">Enlace copiado con éxito</span>
   </div>
 
-  <!-- Modal Aviso Inicial Navidad -->
-  <div id="modalNavidad" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-wa-panel border border-wa-green/40 w-full max-w-md rounded-2xl p-6 shadow-2xl space-y-4 text-center relative overflow-hidden">
-      <div class="absolute -top-10 -right-10 w-32 h-32 bg-red-500/10 rounded-full blur-2xl pointer-events-none"></div>
-      <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-wa-green/10 rounded-full blur-2xl pointer-events-none"></div>
-
-      <button onclick="cerrarModalNavidad()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1 text-lg" aria-label="Cerrar aviso">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="mx-auto w-16 h-16 rounded-full bg-red-500/15 border border-red-400/30 flex items-center justify-center text-3xl shadow-inner">
-        🎄
-      </div>
-
-      <div class="space-y-2 relative z-10">
-        <h3 class="text-2xl font-extrabold text-white tracking-tight">
-          ¡Feliz Navidad, <span class="text-wa-green">Morriña Cero</span>!
-        </h3>
-        <p class="text-sm text-slate-300 leading-relaxed">
-          Que estas fiestas estén llenas de risas, buenos planes y cero morriña. ¡Gracias por formar parte de este grupo y brindar por un 2027 cargado de quedadas por Pontevedra y Vigo! 🥂✨
-        </p>
-      </div>
-
-      <div class="pt-2 relative z-10">
-        <button onclick="cerrarModalNavidad()" class="w-full py-3 px-6 rounded-full bg-wa-green hover:bg-[#1eb954] text-black font-extrabold text-sm transition shadow-lg hover:shadow-wa-green/20 transform active:scale-95">
-          ¡Igualmente! Ver la web 🍻
-        </button>
-      </div>
-    </div>
-  </div>
-
   <!-- Modal Instrucciones para apuntarse -->
   <div id="modalReglas" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
     <div class="bg-wa-panel border border-wa-border w-full max-w-md rounded-2xl p-5 shadow-2xl space-y-4">
@@ -1207,15 +1176,6 @@
       if (modal) {
         modal.classList.remove('hidden');
         modal.classList.add('flex');
-      }
-    }
-
-    function cerrarModalNavidad() {
-      const modal = document.getElementById('modalNavidad');
-      if (modal) {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-        sessionStorage.setItem('avisoNavidadVisto', 'true');
       }
     }
 
