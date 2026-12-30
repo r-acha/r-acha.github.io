@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página no encontrada | Morriña Cero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            wa: {
+              green: '#22c55e',
+              dark: '#0b141a',
+              panel: '#111b21',
+              card: '#1f2c34',
+              border: '#2a3942'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-wa-dark text-slate-100 font-sans min-h-screen flex items-center justify-center p-4">
+
+  <main class="max-w-md w-full bg-wa-panel border border-wa-border rounded-2xl p-8 text-center shadow-2xl space-y-5">
+    <div class="text-6xl font-black text-wa-green tracking-tighter">404</div>
+
+    <div class="space-y-2">
+      <h1 class="text-xl font-extrabold text-white">¡Te has perdido por las Rías Baixas!</h1>
+      <p class="text-sm text-slate-400">
+        La página que buscas no existe o ha cambiado de sitio. Vuelve a la agenda para no perderte ningún plan.
+      </p>
+    </div>
+
+    <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="/" class="px-5 py-2.5 rounded-full bg-wa-green hover:bg-[#1eb954] text-black font-bold text-sm transition flex items-center justify-center gap-2">
+        <i class="fa-solid fa-house"></i>
+        <span>Ir al inicio</span>
+      </a>
+      <a href="/#agenda-seccion" class="px-5 py-2.5 rounded-full bg-wa-card hover:bg-wa-border text-slate-200 font-semibold text-sm border border-wa-border transition flex items-center justify-center gap-2">
+        <i class="fa-solid fa-calendar-days text-wa-green"></i>
+        <span>Ver Agenda</span>
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>
